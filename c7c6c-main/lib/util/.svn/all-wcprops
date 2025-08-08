@@ -1,0 +1,125 @@
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/repos/coreos_pub/!svn/ver/155077/trunk/lib/util
+END
+fs_qnx4_endian.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/fs_qnx4_endian.c
+END
+crypt.c
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/crypt.c
+END
+password.c
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/password.c
+END
+find_basename.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/find_basename.c
+END
+noecho.c
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/noecho.c
+END
+elf_getsecinfo.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/elf_getsecinfo.c
+END
+expandbrace.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/expandbrace.c
+END
+common.mk
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/154823/trunk/lib/util/common.mk
+END
+module.tmpl
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/module.tmpl
+END
+internal.qpg
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/internal.qpg
+END
+purty.c
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/purty.c
+END
+saccess.c
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/saccess.c
+END
+shadow.c
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/shadow.c
+END
+stat_optimiz.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/stat_optimiz.c
+END
+md5c.c
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/repos/coreos_pub/!svn/ver/155077/trunk/lib/util/md5c.c
+END
+lsdashl.c
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/lsdashl.c
+END
+patmodule.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/patmodule.c
+END
+prerror.c
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/prerror.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/Makefile
+END
+strprtrm.c
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/strprtrm.c
+END

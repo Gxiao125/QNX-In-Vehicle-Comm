@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tinit
+END
+cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tinit/cvsignore
+END
+module.tmpl
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tinit/module.tmpl
+END
+owner.qpg
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tinit/owner.qpg
+END
+package.qpg
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tinit/package.qpg
+END
+tinit.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tinit/tinit.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tinit/Makefile
+END
+common.mk
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tinit/common.mk
+END

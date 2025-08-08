@@ -1,0 +1,1457 @@
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test
+END
+arrayparm.awk
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/arrayparm.awk
+END
+gsubasgn.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/gsubasgn.ok
+END
+funstack.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/funstack.in
+END
+posix.awk
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/posix.awk
+END
+fnarydel.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fnarydel.awk
+END
+back89.in
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/back89.in
+END
+nlfldsep.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nlfldsep.awk
+END
+fldchg.in
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fldchg.in
+END
+splitargv.awk
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/splitargv.awk
+END
+eofsplit.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/eofsplit.ok
+END
+igncdym.in
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/igncdym.in
+END
+funstack.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/funstack.awk
+END
+arynocls.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/arynocls.in
+END
+out2.ok
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/out2.ok
+END
+anchgsub.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/anchgsub.ok
+END
+nofmtch.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nofmtch.ok
+END
+getlnhd.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/getlnhd.awk
+END
+getnr2tm.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/getnr2tm.in
+END
+getnr2tb.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/getnr2tb.awk
+END
+sprintfc.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/sprintfc.awk
+END
+prmreuse.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/prmreuse.ok
+END
+math.awk
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/math.awk
+END
+poundbang
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/poundbang
+END
+getlnbuf.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/getlnbuf.ok
+END
+nasty.awk
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nasty.awk
+END
+fldchgnf.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fldchgnf.in
+END
+zeroflag.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/zeroflag.ok
+END
+splitargv.ok
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/splitargv.ok
+END
+gnureops.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/gnureops.awk
+END
+pid.sh
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/pid.sh
+END
+nfset.ok
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nfset.ok
+END
+ChangeLog
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/ChangeLog
+END
+gensub.in
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/gensub.in
+END
+pipeio2.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/pipeio2.awk
+END
+nors.ok
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nors.ok
+END
+reint.ok
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reint.ok
+END
+igncfs.awk
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/igncfs.awk
+END
+paramdup.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/paramdup.awk
+END
+getline.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/getline.ok
+END
+noparms.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/noparms.awk
+END
+mmap8k.in
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/mmap8k.in
+END
+prmarscl.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/prmarscl.awk
+END
+prdupval.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/prdupval.ok
+END
+litoct.ok
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/litoct.ok
+END
+eofsplit.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/eofsplit.awk
+END
+prt1eval.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/prt1eval.ok
+END
+reparse.in
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reparse.in
+END
+tweakfld.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/tweakfld.in
+END
+numsubstr.in
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/numsubstr.in
+END
+fldchg.awk
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fldchg.awk
+END
+posix.ok
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/posix.ok
+END
+regtest
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/regtest
+END
+convfmt.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/convfmt.ok
+END
+nfldstr.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nfldstr.ok
+END
+dynlj.ok
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/dynlj.ok
+END
+clobber.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/clobber.awk
+END
+backgsub.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/backgsub.ok
+END
+argarray.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/argarray.awk
+END
+prmarscl.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/prmarscl.ok
+END
+convfmt.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/convfmt.awk
+END
+opasnidx.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/opasnidx.ok
+END
+rswhite.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/rswhite.ok
+END
+anchgsub.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/anchgsub.in
+END
+numindex.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/numindex.ok
+END
+swaplns.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/swaplns.ok
+END
+fflush.sh
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fflush.sh
+END
+substr.awk
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/substr.awk
+END
+printf1.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/printf1.awk
+END
+clsflnam.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/clsflnam.ok
+END
+manpage
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/manpage
+END
+gnureops.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/gnureops.ok
+END
+getlnbuf.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/getlnbuf.in
+END
+asgext.awk
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/asgext.awk
+END
+prdupval.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/prdupval.awk
+END
+pipeio1.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/pipeio1.ok
+END
+intest.ok
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/intest.ok
+END
+nofmtch.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nofmtch.awk
+END
+splitargv.in
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/splitargv.in
+END
+arysubnm.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/arysubnm.awk
+END
+gsubtest.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/gsubtest.awk
+END
+fnarray.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fnarray.awk
+END
+strftlng.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/strftlng.awk
+END
+nfset.in
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nfset.in
+END
+splitwht.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/splitwht.ok
+END
+reint.in
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reint.in
+END
+nors.in
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nors.in
+END
+sclforin.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/sclforin.ok
+END
+getlnbuf.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/getlnbuf.awk
+END
+messages.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/messages.awk
+END
+pcntplus.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/pcntplus.awk
+END
+argtest.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/argtest.awk
+END
+printf1.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/printf1.ok
+END
+tradanch.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/tradanch.ok
+END
+rs.ok
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/rs.ok
+END
+funsmnam.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/funsmnam.ok
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/README
+END
+sclifin.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/sclifin.ok
+END
+math.ok
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/math.ok
+END
+prdupval.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/prdupval.in
+END
+out3.ok
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/out3.ok
+END
+asgext.ok
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/asgext.ok
+END
+tradanch.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/tradanch.awk
+END
+funsmnam.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/funsmnam.awk
+END
+rswhite.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/rswhite.awk
+END
+opasnidx.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/opasnidx.awk
+END
+longwrds.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/longwrds.ok
+END
+strftlng.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/strftlng.ok
+END
+splitvar.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/splitvar.ok
+END
+strftime.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/strftime.awk
+END
+nonl.ok
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nonl.ok
+END
+prt1eval.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/prt1eval.awk
+END
+litoct.awk
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/litoct.awk
+END
+paramdup.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/paramdup.ok
+END
+igncfs.ok
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/igncfs.ok
+END
+fieldwdth.ok
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fieldwdth.ok
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/Makefile.in
+END
+fstabplus.awk
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fstabplus.awk
+END
+splitvar.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/splitvar.awk
+END
+backgsub.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/backgsub.in
+END
+fnamedat.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fnamedat.ok
+END
+fnparydl.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fnparydl.ok
+END
+substr.ok
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/substr.ok
+END
+rswhite.in
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/rswhite.in
+END
+swaplns.in
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/swaplns.in
+END
+numindex.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/numindex.in
+END
+compare.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/compare.ok
+END
+sprintfc.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/sprintfc.ok
+END
+nfset.awk
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nfset.awk
+END
+clsflnam.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/clsflnam.in
+END
+reindops.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reindops.awk
+END
+fsbs.ok
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fsbs.ok
+END
+manyfiles.awk
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/manyfiles.awk
+END
+gtlnbufv.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/gtlnbufv.awk
+END
+getline.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/getline.awk
+END
+fnarray.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fnarray.ok
+END
+noeffect.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/noeffect.awk
+END
+igncdym.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/igncdym.awk
+END
+fstabplus.ok
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fstabplus.ok
+END
+badargs.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/badargs.ok
+END
+arynocls.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/arynocls.awk
+END
+nlstrina.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nlstrina.awk
+END
+defref.awk
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/defref.awk
+END
+delarprm.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/delarprm.ok
+END
+nondec.ok
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nondec.ok
+END
+nlfldsep.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nlfldsep.ok
+END
+reparse.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reparse.awk
+END
+tweakfld.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/tweakfld.awk
+END
+getnr2tm.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/getnr2tm.awk
+END
+pid.ok
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/pid.ok
+END
+fsrs.ok
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fsrs.ok
+END
+intest.awk
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/intest.awk
+END
+pipeio1.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/pipeio1.awk
+END
+rs.in
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/rs.in
+END
+tradanch.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/tradanch.in
+END
+gsubasgn.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/gsubasgn.awk
+END
+reindops.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reindops.ok
+END
+rand.ok
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/rand.ok
+END
+pid.awk
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/pid.awk
+END
+negexp.ok
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/negexp.ok
+END
+getnr2tb.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/getnr2tb.ok
+END
+splitwht.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/splitwht.awk
+END
+asgext.in
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/asgext.in
+END
+out1.ok
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/out1.ok
+END
+defref.ok
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/defref.ok
+END
+prtoeval.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/prtoeval.ok
+END
+rand.awk
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/rand.awk
+END
+arrayparm.ok
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/arrayparm.ok
+END
+awkpath.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/awkpath.ok
+END
+numindex.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/numindex.awk
+END
+swaplns.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/swaplns.awk
+END
+splitvar.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/splitvar.in
+END
+prtoeval.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/prtoeval.awk
+END
+igncfs.in
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/igncfs.in
+END
+pipeio2.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/pipeio2.ok
+END
+argarray.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/argarray.ok
+END
+clobber.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/clobber.ok
+END
+clsflnam.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/clsflnam.awk
+END
+argtest.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/argtest.ok
+END
+childin.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/childin.ok
+END
+numsubstr.awk
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/numsubstr.awk
+END
+fnamedat.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fnamedat.in
+END
+poundbang.ok
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/poundbang.ok
+END
+funstack.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/funstack.ok
+END
+nonl.awk
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nonl.awk
+END
+noparms.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/noparms.ok
+END
+back89.ok
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/back89.ok
+END
+resplit.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/resplit.ok
+END
+zeroflag.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/zeroflag.awk
+END
+compare.in
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/compare.in
+END
+arrayref.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/arrayref.awk
+END
+fldchgnf.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fldchgnf.awk
+END
+opasnslf.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/opasnslf.ok
+END
+sprintfc.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/sprintfc.in
+END
+fsrs.awk
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fsrs.awk
+END
+fflush.ok
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fflush.ok
+END
+fldchg.ok
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fldchg.ok
+END
+sclforin.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/sclforin.awk
+END
+dynlj.awk
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/dynlj.awk
+END
+igncdym.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/igncdym.ok
+END
+fsbs.in
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fsbs.in
+END
+arynocls.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/arynocls.ok
+END
+nlstrina.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nlstrina.ok
+END
+reint.awk
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reint.awk
+END
+ignrcase.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/ignrcase.ok
+END
+gensub.awk
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/gensub.awk
+END
+nasty.ok
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nasty.ok
+END
+compare.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/compare.awk
+END
+gsubtest.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/gsubtest.ok
+END
+arysubnm.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/arysubnm.ok
+END
+sclifin.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/sclifin.awk
+END
+getnr2tm.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/getnr2tm.ok
+END
+anchgsub.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/anchgsub.awk
+END
+intprec.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/intprec.ok
+END
+nlfldsep.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nlfldsep.in
+END
+longwrds.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/longwrds.awk
+END
+pcntplus.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/pcntplus.ok
+END
+fsrs.in
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fsrs.in
+END
+arrayref.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/arrayref.ok
+END
+fldchgnf.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fldchgnf.ok
+END
+prmreuse.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/prmreuse.awk
+END
+inftest.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/inftest.ok
+END
+intprec.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/intprec.awk
+END
+delarprm.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/delarprm.awk
+END
+nondec.awk
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/nondec.awk
+END
+reindops.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reindops.in
+END
+gensub.ok
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/gensub.ok
+END
+getnr2tb.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/getnr2tb.in
+END
+subslash.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/subslash.ok
+END
+inftest.awk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/inftest.awk
+END
+getlnhd.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/getlnhd.ok
+END
+fnparydl.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fnparydl.awk
+END
+fnamedat.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fnamedat.awk
+END
+noeffect.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/noeffect.ok
+END
+backgsub.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/backgsub.awk
+END
+subslash.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/subslash.awk
+END
+opasnslf.awk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/opasnslf.awk
+END
+reparse.ok
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reparse.ok
+END
+tweakfld.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/tweakfld.ok
+END
+numsubstr.ok
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/numsubstr.ok
+END
+fnarydel.ok
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/fnarydel.ok
+END
+pipeio2.in
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/pipeio2.in
+END
+argarray.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/argarray.in
+END

@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/155437/trunk/lib/c/startup/mips
+END
+crti.S
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/startup/mips/crti.S
+END
+crtn_PIC.S
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/154853/trunk/lib/c/startup/mips/crtn_PIC.S
+END
+crt1_PIC.S
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/155437/trunk/lib/c/startup/mips/crt1_PIC.S
+END
+crtn.S
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/startup/mips/crtn.S
+END
+mcrt1.S
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/startup/mips/mcrt1.S
+END
+crt1.S
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/startup/mips/crt1.S
+END
+nto.link
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/startup/mips/nto.link
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/startup/mips/Makefile
+END
+crti_PIC.S
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/154853/trunk/lib/c/startup/mips/crti_PIC.S
+END

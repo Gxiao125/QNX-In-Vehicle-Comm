@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/public/x86
+END
+smpxchg.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/public/x86/smpxchg.h
+END
+inline.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/public/x86/inline.h
+END
+inout.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/public/x86/inout.h
+END
+platform.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/public/x86/platform.h
+END
+cpuinline.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/public/x86/cpuinline.h
+END
+string.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/public/x86/string.h
+END

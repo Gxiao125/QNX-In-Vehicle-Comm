@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/mips
+END
+__my_thread_exit.S
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/mips/__my_thread_exit.S
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/mips/Makefile
+END

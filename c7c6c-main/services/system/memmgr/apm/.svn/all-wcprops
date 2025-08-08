@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/156972/trunk/services/system/memmgr/apm
+END
+apm_internal.h
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/156972/trunk/services/system/memmgr/apm/apm_internal.h
+END
+init_apm.S
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/memmgr/apm/init_apm.S
+END
+apm.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/156972/trunk/services/system/memmgr/apm/apm.c
+END

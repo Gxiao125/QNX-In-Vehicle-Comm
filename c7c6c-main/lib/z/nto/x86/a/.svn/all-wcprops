@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/z/nto/x86/a
+END
+.cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/z/nto/x86/a/.cvsignore
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/z/nto/x86/a/Makefile
+END

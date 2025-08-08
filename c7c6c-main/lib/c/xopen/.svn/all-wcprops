@@ -1,0 +1,425 @@
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/repos/coreos_pub/!svn/ver/156761/trunk/lib/c/xopen
+END
+_rand48.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/_rand48.c
+END
+crypt.c
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/crypt.c
+END
+pthread_concurrency.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/pthread_concurrency.c
+END
+readv.c
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/readv.c
+END
+drand48.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/drand48.c
+END
+setenv.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/setenv.c
+END
+statvfs64.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/statvfs64.c
+END
+erand48.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/erand48.c
+END
+utimes.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/utimes.c
+END
+poll.c
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/poll.c
+END
+unsetenv.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/unsetenv.c
+END
+jrand48.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/jrand48.c
+END
+ioctl.c
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/ioctl.c
+END
+lrand48.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/lrand48.c
+END
+mrand48.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/mrand48.c
+END
+nrand48.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/nrand48.c
+END
+nice.c
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/nice.c
+END
+nftw.c
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/156761/trunk/lib/c/xopen/nftw.c
+END
+syslog.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/syslog.c
+END
+writev.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/writev.c
+END
+getpriority.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/getpriority.c
+END
+srand48.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/srand48.c
+END
+statvfs.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/statvfs.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/Makefile
+END
+setpriority.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/setpriority.c
+END
+pthread_attr_getguardsize.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/pthread_attr_getguardsize.c
+END
+fchdir.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/fchdir.c
+END
+ftok.c
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/ftok.c
+END
+creat64.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/creat64.c
+END
+pwrite.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/pwrite.c
+END
+pthread_attr_setguardsize.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/pthread_attr_setguardsize.c
+END
+fstatvfs64.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/fstatvfs64.c
+END
+getsubopt.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/getsubopt.c
+END
+waitid.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/waitid.c
+END
+times.c
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/times.c
+END
+truncate.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/truncate.c
+END
+__waitid_net.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/__waitid_net.c
+END
+getrusage.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/getrusage.c
+END
+tmpnam.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/tmpnam.c
+END
+swab.c
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/swab.c
+END
+getrlimit.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/getrlimit.c
+END
+fstatvfs.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/fstatvfs.c
+END
+realpath.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/realpath.c
+END
+ftruncate64.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/ftruncate64.c
+END
+lockf64.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/lockf64.c
+END
+setrlimit.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/setrlimit.c
+END
+hsearch.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/hsearch.c
+END
+gethostname.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/gethostname.c
+END
+lsearch.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/lsearch.c
+END
+gettimeofday.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/gettimeofday.c
+END
+__statvfs_check.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/__statvfs_check.c
+END
+getitimer.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/getitimer.c
+END
+fstat64.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/fstat64.c
+END
+seed48.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/seed48.c
+END
+usleep.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/usleep.c
+END
+lockf.c
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/lockf.c
+END
+truncate64.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/truncate64.c
+END
+tcgetsid.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/tcgetsid.c
+END
+open64.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/open64.c
+END
+pty.c
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/pty.c
+END
+sync.c
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/sync.c
+END
+lcong48.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/lcong48.c
+END
+random.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/random.c
+END
+putenv.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/putenv.c
+END
+ualarm.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/ualarm.c
+END
+killpg.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/killpg.c
+END
+getpgid.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/getpgid.c
+END
+setpgrp.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/setpgrp.c
+END
+stat64.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/stat64.c
+END
+pread.c
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/xopen/pread.c
+END

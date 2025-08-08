@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkasmoff
+END
+cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkasmoff/cvsignore
+END
+module.tmpl
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkasmoff/module.tmpl
+END
+owner.qpg
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkasmoff/owner.qpg
+END
+package.qpg
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkasmoff/package.qpg
+END
+mkasmoff.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkasmoff/mkasmoff.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkasmoff/Makefile
+END
+common.mk
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkasmoff/common.mk
+END

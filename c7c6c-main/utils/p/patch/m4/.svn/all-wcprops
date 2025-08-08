@@ -1,0 +1,131 @@
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4
+END
+setmode.m4
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/setmode.m4
+END
+getopt.m4
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/getopt.m4
+END
+backupfile.m4
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/backupfile.m4
+END
+stdbool.m4
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/stdbool.m4
+END
+d-ino.m4
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/d-ino.m4
+END
+mkdir.m4
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/mkdir.m4
+END
+malloc.m4
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/malloc.m4
+END
+unlocked-io.m4
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/unlocked-io.m4
+END
+utimbuf.m4
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/utimbuf.m4
+END
+memchr.m4
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/memchr.m4
+END
+mbrtowc.m4
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/mbrtowc.m4
+END
+rmdir.m4
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/rmdir.m4
+END
+dirname.m4
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/dirname.m4
+END
+realloc.m4
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/realloc.m4
+END
+xalloc.m4
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/xalloc.m4
+END
+mbstate_t.m4
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/mbstate_t.m4
+END
+dos.m4
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/dos.m4
+END
+onceonly.m4
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/onceonly.m4
+END
+quotearg.m4
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/quotearg.m4
+END
+error.m4
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/error.m4
+END
+quote.m4
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/p/patch/m4/quote.m4
+END

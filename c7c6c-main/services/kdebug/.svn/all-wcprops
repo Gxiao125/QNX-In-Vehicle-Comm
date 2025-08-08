@@ -1,0 +1,77 @@
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/repos/coreos_pub/!svn/ver/154853/trunk/services/kdebug
+END
+cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/cvsignore
+END
+module.tmpl
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/154168/trunk/services/kdebug/module.tmpl
+END
+internal.qpg
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/internal.qpg
+END
+doc
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/doc
+END
+main.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/main.c
+END
+kdebug.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/kdebug.h
+END
+cache_ctrl.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/cache_ctrl.c
+END
+asmoff.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/asmoff.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/Makefile
+END
+vaddrinfo.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/vaddrinfo.c
+END
+common.mk
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/common.mk
+END
+kprintf.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/kprintf.c
+END

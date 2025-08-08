@@ -1,0 +1,161 @@
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src
+END
+incremen.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/incremen.c
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/Makefile.in
+END
+rtapelib.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/rtapelib.c
+END
+rmt.c
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/rmt.c
+END
+delete.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/delete.c
+END
+names.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/names.c
+END
+create.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/create.c
+END
+mangle.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/mangle.c
+END
+ansi2knr.1
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/ansi2knr.1
+END
+ChangeLog
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/ChangeLog
+END
+rmt.h
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/rmt.h
+END
+arith.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/arith.c
+END
+buffer.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/buffer.c
+END
+extract.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/extract.c
+END
+list.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/list.c
+END
+arith.h
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/arith.h
+END
+update.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/update.c
+END
+open3.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/open3.c
+END
+compare.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/compare.c
+END
+tar.c
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/tar.c
+END
+ansi2knr.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/ansi2knr.c
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/Makefile.am
+END
+system.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/system.h
+END
+misc.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/misc.c
+END
+tar.h
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/tar.h
+END
+common.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/src/common.h
+END

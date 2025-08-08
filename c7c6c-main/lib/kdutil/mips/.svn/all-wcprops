@@ -1,0 +1,65 @@
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/mips
+END
+discover_num_tlb.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/mips/discover_num_tlb.c
+END
+do_save.S
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/mips/do_save.S
+END
+restore_core.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/mips/restore_core.h
+END
+cpu_kdintl.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/mips/cpu_kdintl.h
+END
+r4k_update_tlb.S
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/mips/r4k_update_tlb.S
+END
+cpu_map.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/mips/cpu_map.c
+END
+cpu_save_extra.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/mips/cpu_save_extra.c
+END
+save_core.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/mips/save_core.h
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/mips/Makefile
+END
+cpu_get_cpunum.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/mips/cpu_get_cpunum.c
+END

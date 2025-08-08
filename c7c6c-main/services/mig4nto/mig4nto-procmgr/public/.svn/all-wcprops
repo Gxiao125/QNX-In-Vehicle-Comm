@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/public
+END
+mig4nto_procmsg.h
+K 25
+svn:wc:ra_dav:version-url
+V 101
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/public/mig4nto_procmsg.h
+END
+mig4nto_rcvmsg.h
+K 25
+svn:wc:ra_dav:version-url
+V 100
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/public/mig4nto_rcvmsg.h
+END
+mig4nto_table.h
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/public/mig4nto_table.h
+END

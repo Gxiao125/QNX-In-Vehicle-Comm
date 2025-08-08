@@ -1,0 +1,323 @@
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib
+END
+Make_vms.com
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/Make_vms.com
+END
+infcodes.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/infcodes.h
+END
+configure
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/configure
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/Makefile.in
+END
+inffixed.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/inffixed.h
+END
+deflate.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/deflate.c
+END
+zutil.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/zutil.c
+END
+gzio.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/gzio.c
+END
+deflate.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/deflate.h
+END
+algorithm.doc
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/algorithm.doc
+END
+Makefile.dj2
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/Makefile.dj2
+END
+infutil.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/infutil.c
+END
+crc32.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/crc32.c
+END
+zlib.def
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/zlib.def
+END
+zutil.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/zutil.h
+END
+infutil.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/infutil.h
+END
+trees.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/trees.c
+END
+algorithm.txt
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/algorithm.txt
+END
+zconf.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/zconf.h
+END
+minigzip.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/minigzip.c
+END
+INDEX
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/INDEX
+END
+trees.h
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/trees.h
+END
+infblock.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/infblock.c
+END
+inffast.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/inffast.c
+END
+compress.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/compress.c
+END
+example.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/example.c
+END
+.cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/.cvsignore
+END
+infblock.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/infblock.h
+END
+Makefile.riscos
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/Makefile.riscos
+END
+inffast.h
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/inffast.h
+END
+Makefile.tc
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/Makefile.tc
+END
+descrip.mms
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/descrip.mms
+END
+zlib.dsp
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/zlib.dsp
+END
+zlib.h
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/zlib.h
+END
+ChangeLog
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/ChangeLog
+END
+build_zlib.com
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/build_zlib.com
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/README
+END
+Makefile.bor
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/Makefile.bor
+END
+Makefile.msc
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/Makefile.msc
+END
+inftrees.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/inftrees.c
+END
+zlib.3
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/zlib.3
+END
+Makefile.b32
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/Makefile.b32
+END
+Makefile.sas
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/Makefile.sas
+END
+inflate.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/inflate.c
+END
+zlib.html
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/zlib.html
+END
+zlib.rc
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/zlib.rc
+END
+uncompr.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/uncompr.c
+END
+inftrees.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/inftrees.h
+END
+FAQ
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/FAQ
+END
+Makefile.wat
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/Makefile.wat
+END
+infcodes.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/infcodes.c
+END
+adler32.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/adler32.c
+END
+maketree.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/maketree.c
+END

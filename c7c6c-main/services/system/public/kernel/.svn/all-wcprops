@@ -1,0 +1,119 @@
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/156972/trunk/services/system/public/kernel
+END
+cpu_ppc.h
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/155038/trunk/services/system/public/kernel/cpu_ppc.h
+END
+objects.h
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/156713/trunk/services/system/public/kernel/objects.h
+END
+cpu_x86.h
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/public/kernel/cpu_x86.h
+END
+nto.h
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/public/kernel/nto.h
+END
+kerext.h
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/156752/trunk/services/system/public/kernel/kerext.h
+END
+proto.h
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/public/kernel/proto.h
+END
+types.h
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/156972/trunk/services/system/public/kernel/types.h
+END
+memclass.h
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/156972/trunk/services/system/public/kernel/memclass.h
+END
+query.h
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/public/kernel/query.h
+END
+mempart.h
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/156972/trunk/services/system/public/kernel/mempart.h
+END
+cpu_c6x.h
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/public/kernel/cpu_c6x.h
+END
+cpu_mips.h
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/public/kernel/cpu_mips.h
+END
+cpu_sh.h
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/public/kernel/cpu_sh.h
+END
+hooks.h
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/public/kernel/hooks.h
+END
+macros.h
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/public/kernel/macros.h
+END
+apm_spawn.h
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/public/kernel/apm_spawn.h
+END
+debug.h
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/public/kernel/debug.h
+END
+cpu_arm.h
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/public/kernel/cpu_arm.h
+END
+proctypes.h
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/public/kernel/proctypes.h
+END

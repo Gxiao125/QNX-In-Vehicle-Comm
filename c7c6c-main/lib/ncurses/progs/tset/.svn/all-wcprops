@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/tset
+END
+cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/tset/cvsignore
+END
+tset.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/tset/tset.c
+END
+pinfo.mk
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/tset/pinfo.mk
+END
+Makefile.dnm
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/tset/Makefile.dnm
+END
+tset.use
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/tset/tset.use
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/tset/Makefile
+END

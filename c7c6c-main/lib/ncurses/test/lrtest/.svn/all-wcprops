@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/test/lrtest
+END
+lrtest.mk
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/test/lrtest/lrtest.mk
+END
+lrtest.use
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/test/lrtest/lrtest.use
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/test/lrtest/Makefile
+END
+lrtest.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/test/lrtest/lrtest.c
+END

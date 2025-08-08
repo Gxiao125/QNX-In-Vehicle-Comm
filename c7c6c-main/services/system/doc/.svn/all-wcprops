@@ -1,0 +1,125 @@
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153385/trunk/services/system/doc
+END
+fdmax.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/fdmax.c
+END
+crash.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/crash.c
+END
+instr-event-table.txt
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/instr-event-table.txt
+END
+mm-cpu-specific
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/mm-cpu-specific
+END
+PORTING
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153385/trunk/services/system/doc/PORTING
+END
+roadmap
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/roadmap
+END
+source-org
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/source-org
+END
+kernel.txt
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/kernel.txt
+END
+DocumentZ-net.doc
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/DocumentZ-net.doc
+END
+rsrcdbmgr.txt
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/rsrcdbmgr.txt
+END
+TODO
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/TODO
+END
+proc-20061026.xls
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/proc-20061026.xls
+END
+pa_optimizations.txt
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/pa_optimizations.txt
+END
+rsrcdbmgr-changes.txt
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/rsrcdbmgr-changes.txt
+END
+OPTIMIZATIONS
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/OPTIMIZATIONS
+END
+libc-20061026.xls
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/libc-20061026.xls
+END
+DocumentZ.doc
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/DocumentZ.doc
+END
+pubheader.txt
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/pubheader.txt
+END
+instr.txt
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/instr.txt
+END
+MSGPASS
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/doc/MSGPASS
+END

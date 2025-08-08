@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gzip/msdos
+END
+Makefile.djg
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gzip/msdos/Makefile.djg
+END
+gzip.prj
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gzip/msdos/gzip.prj
+END
+doturboc.bat
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gzip/msdos/doturboc.bat
+END
+match.asm
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gzip/msdos/match.asm
+END
+tailor.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gzip/msdos/tailor.c
+END
+Makefile.bor
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gzip/msdos/Makefile.bor
+END
+Makefile.msc
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gzip/msdos/Makefile.msc
+END

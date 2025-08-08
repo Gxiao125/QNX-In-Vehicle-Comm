@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples
+END
+module.tmpl
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/module.tmpl
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/Makefile
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/README
+END
+common.mk
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/common.mk
+END

@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/repos/coreos_pub/!svn/ver/156604/trunk/lib/c/startup/ppc
+END
+crti.S
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/startup/ppc/crti.S
+END
+crtn.S
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/startup/ppc/crtn.S
+END
+mcrt1.S
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/startup/ppc/mcrt1.S
+END
+crt1.S
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/156604/trunk/lib/c/startup/ppc/crt1.S
+END
+nto.link
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/startup/ppc/nto.link
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/startup/ppc/Makefile
+END

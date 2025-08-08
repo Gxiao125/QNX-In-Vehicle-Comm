@@ -1,0 +1,13 @@
+K 10
+svn:ignore
+V 63
+SCC.mdp
+SCC.ncb
+SCC.opt
+SCC.dsw
+SCC.plg
+Debug
+Release
+Makefile
+
+END

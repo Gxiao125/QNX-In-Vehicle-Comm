@@ -1,0 +1,479 @@
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/Makefile.in
+END
+spencer.inp
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/spencer.inp
+END
+empty.good
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/empty.good
+END
+inclib.inp
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/inclib.inp
+END
+mac-mf.inp
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/mac-mf.inp
+END
+middle.good
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/middle.good
+END
+inclib.good
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/inclib.good
+END
+mac-mf.good
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/mac-mf.good
+END
+8to7.good
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/8to7.good
+END
+xabcx.inp
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/xabcx.inp
+END
+cv-vars.sed
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/cv-vars.sed
+END
+writeout.sed
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/writeout.sed
+END
+allsub.sed
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/allsub.sed
+END
+8bit.good
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/8bit.good
+END
+subwrt2.good
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/subwrt2.good
+END
+noeol.inp
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/noeol.inp
+END
+noeol.good
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/noeol.good
+END
+middle.sed
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/middle.sed
+END
+empty.sed
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/empty.sed
+END
+newjis.sed
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/newjis.sed
+END
+enable.inp
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/enable.inp
+END
+wrtout1.good
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/wrtout1.good
+END
+subwrite.sed
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/subwrite.sed
+END
+help.good
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/help.good
+END
+8bit.sed
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/8bit.sed
+END
+manis.sed
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/manis.sed
+END
+linecnt.inp
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/linecnt.inp
+END
+khadafy.sed
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/khadafy.sed
+END
+numsub.sed
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/numsub.sed
+END
+linecnt.good
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/linecnt.good
+END
+newjis.good
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/newjis.good
+END
+head.inp
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/head.inp
+END
+dollar.sed
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/dollar.sed
+END
+readin.good
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/readin.good
+END
+readin.in2
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/readin.in2
+END
+xabcx.good
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/xabcx.good
+END
+sep.sed
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/sep.sed
+END
+cv-vars.inp
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/cv-vars.inp
+END
+writeout.inp
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/writeout.inp
+END
+spencer.sh
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/spencer.sh
+END
+distrib.sed
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/distrib.sed
+END
+8to7.sed
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/8to7.sed
+END
+readin.sed
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/readin.sed
+END
+wrtout2.good
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/wrtout2.good
+END
+dc.good
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/dc.good
+END
+madding.sed
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/madding.sed
+END
+sep.good
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/sep.good
+END
+empty.inp
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/empty.inp
+END
+newjis.inp
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/newjis.inp
+END
+head.good
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/head.good
+END
+subwrite.inp
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/subwrite.inp
+END
+madding.good
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/madding.good
+END
+8bit.inp
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/8bit.inp
+END
+khadafy.inp
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/khadafy.inp
+END
+manis.inp
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/manis.inp
+END
+numsub.inp
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/numsub.inp
+END
+dollar.inp
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/dollar.inp
+END
+cv-vars.good
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/cv-vars.good
+END
+inclib.sed
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/inclib.sed
+END
+mac-mf.sed
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/mac-mf.sed
+END
+sep.inp
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/sep.inp
+END
+enable.good
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/enable.good
+END
+xabcx.sed
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/xabcx.sed
+END
+distrib.inp
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/distrib.inp
+END
+noeol.sed
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/noeol.sed
+END
+readin.inp
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/readin.inp
+END
+distrib.good
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/distrib.good
+END
+madding.inp
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/madding.inp
+END
+subwrt1.good
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/subwrt1.good
+END
+numsub.good
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/numsub.good
+END
+enable.sed
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/enable.sed
+END
+version.gin
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/version.gin
+END
+dollar.good
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/dollar.good
+END
+linecnt.sed
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/linecnt.sed
+END
+allsub.good
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/allsub.good
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/Makefile.am
+END
+distrib.sh
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/distrib.sh
+END
+dc.inp
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/dc.inp
+END
+head.sed
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/s/sed/testsuite/head.sed
+END

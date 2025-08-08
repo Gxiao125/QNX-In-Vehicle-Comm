@@ -1,0 +1,71 @@
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/doc
+END
+header.texi
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/doc/header.texi
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/doc/Makefile.in
+END
+mdate-sh
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/doc/mdate-sh
+END
+stamp-vti
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/doc/stamp-vti
+END
+getdate.texi
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/doc/getdate.texi
+END
+ChangeLog
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/doc/ChangeLog
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/doc/Makefile.am
+END
+convtexi.pl
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/doc/convtexi.pl
+END
+texinfo.tex
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/doc/texinfo.tex
+END
+version.texi
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/doc/version.texi
+END
+tar.texi
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/doc/tar.texi
+END

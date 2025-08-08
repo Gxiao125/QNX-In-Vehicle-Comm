@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/d/diff/lib/posix
+END
+regex.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/d/diff/lib/posix/regex.h
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/d/diff/lib/posix/Makefile.in
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/d/diff/lib/posix/Makefile.am
+END

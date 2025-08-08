@@ -1,0 +1,71 @@
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/missing
+END
+memcmp.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/missing/memcmp.c
+END
+strtod.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/missing/strtod.c
+END
+strerror.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/missing/strerror.c
+END
+strncasecmp.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/missing/strncasecmp.c
+END
+system.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/missing/system.c
+END
+strchr.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/missing/strchr.c
+END
+tzset.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/missing/tzset.c
+END
+memcpy.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/missing/memcpy.c
+END
+memset.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/missing/memset.c
+END
+strftime.3
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/missing/strftime.3
+END
+strftime.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/missing/strftime.c
+END

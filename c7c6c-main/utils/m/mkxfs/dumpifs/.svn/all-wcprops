@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/154823/trunk/utils/m/mkxfs/dumpifs
+END
+module.tmpl
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/154823/trunk/utils/m/mkxfs/dumpifs/module.tmpl
+END
+dumpifs.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153624/trunk/utils/m/mkxfs/dumpifs/dumpifs.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkxfs/dumpifs/Makefile
+END

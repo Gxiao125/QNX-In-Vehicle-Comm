@@ -1,0 +1,115 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/utils/m/mkrom
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+cvsignore
+file
+
+
+
+
+2007-11-06T14:50:30.000000Z
+6ec1b2c707f83d04e88e491d8a400a15
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+nto
+dir
+
+module.tmpl
+file
+
+
+
+
+2007-11-06T14:50:30.000000Z
+9db57dc17a8a7e7abc3a65ded7b8499d
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+package.qpg
+file
+
+
+
+
+2007-11-06T14:50:30.000000Z
+78c6857f3e4fd93050158afbc467638f
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+win32
+dir
+
+mkrom.c
+file
+
+
+
+
+2007-11-06T14:50:30.000000Z
+5c6e75cf3f4671657504a993b2715609
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+solaris
+dir
+
+Makefile
+file
+
+
+
+
+2007-11-06T14:50:30.000000Z
+299b40fa39558b931653222b90ced33b
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+common.mk
+file
+
+
+
+
+2007-11-06T14:50:30.000000Z
+9bd642b870163feafc11b6188a814fec
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

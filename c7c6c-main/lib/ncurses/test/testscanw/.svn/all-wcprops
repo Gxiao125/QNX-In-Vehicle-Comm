@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/test/testscanw
+END
+testscanw.mk
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/test/testscanw/testscanw.mk
+END
+testscanw.use
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/test/testscanw/testscanw.use
+END
+testscanw.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/test/testscanw/testscanw.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/test/testscanw/Makefile
+END

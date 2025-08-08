@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/repos/coreos_pub/!svn/ver/155057/trunk/lib/util/nto
+END
+fsys_stat.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/nto/fsys_stat.c
+END
+stresc.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/nto/stresc.c
+END
+fish_time_nto.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/nto/fish_time_nto.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/util/nto/Makefile
+END

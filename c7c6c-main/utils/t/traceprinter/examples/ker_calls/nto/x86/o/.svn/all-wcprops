@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/ker_calls/nto/x86/o
+END
+.cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 104
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/ker_calls/nto/x86/o/.cvsignore
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 102
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/ker_calls/nto/x86/o/Makefile
+END

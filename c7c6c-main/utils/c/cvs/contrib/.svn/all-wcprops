@@ -1,0 +1,239 @@
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/Makefile.in
+END
+commit_prep.in
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/commit_prep.in
+END
+log.in
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/log.in
+END
+clmerge.pl
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/clmerge.pl
+END
+mfpipe.pl
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/mfpipe.pl
+END
+debug_check_log.sh
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/debug_check_log.sh
+END
+log_accum.in
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/log_accum.in
+END
+sccs2rcs.csh
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/sccs2rcs.csh
+END
+cvscheck.sh
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/cvscheck.sh
+END
+cvs_acls.in
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/cvs_acls.in
+END
+cvs2vendor.sh
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/cvs2vendor.sh
+END
+rcs-to-cvs.sh
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/rcs-to-cvs.sh
+END
+pvcs2rcs.in
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/pvcs2rcs.in
+END
+rcslock.pl
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/rcslock.pl
+END
+.cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/.cvsignore
+END
+cln_hist.pl
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/cln_hist.pl
+END
+descend.man
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/descend.man
+END
+dirfns.shar
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/dirfns.shar
+END
+clmerge.in
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/clmerge.in
+END
+rcs2log.sh
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/rcs2log.sh
+END
+mfpipe.in
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/mfpipe.in
+END
+ChangeLog
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/ChangeLog
+END
+listen2.mak
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/listen2.mak
+END
+commit_prep.pl
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/commit_prep.pl
+END
+sccs2rcs.in
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/sccs2rcs.in
+END
+log.pl
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/log.pl
+END
+check_cvs.in
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/check_cvs.in
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/README
+END
+rcs2sccs.sh
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/rcs2sccs.sh
+END
+intro.doc
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/intro.doc
+END
+listen2.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/listen2.c
+END
+log_accum.pl
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/log_accum.pl
+END
+cvscheck.man
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/cvscheck.man
+END
+rcslock.in
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/rcslock.in
+END
+cvs_acls.pl
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/cvs_acls.pl
+END
+cln_hist.in
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/cln_hist.in
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/Makefile.am
+END
+descend.sh
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/descend.sh
+END
+cvshelp.man
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/contrib/cvshelp.man
+END

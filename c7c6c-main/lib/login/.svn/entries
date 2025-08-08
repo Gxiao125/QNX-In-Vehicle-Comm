@@ -1,0 +1,92 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/lib/login
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+nto
+dir
+
+module.tmpl
+file
+
+
+
+
+2007-11-07T00:12:24.000000Z
+62a352ad5cec9f9fae2d4e31d1348de2
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+package.qpg
+file
+
+
+
+
+2007-11-07T00:12:24.000000Z
+12078de8ad1453044bd4981bbd16388f
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+c
+dir
+
+h
+dir
+
+Makefile
+file
+
+
+
+
+2007-11-07T00:12:24.000000Z
+299b40fa39558b931653222b90ced33b
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+public
+dir
+
+common.mk
+file
+
+
+
+
+2007-11-07T00:12:24.000000Z
+7d8474c8c0aa9ec4b05a728de487a44b
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

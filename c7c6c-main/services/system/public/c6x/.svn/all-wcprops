@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/public/c6x
+END
+syspage.h
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/public/c6x/syspage.h
+END
+neutrino.h
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/public/c6x/neutrino.h
+END
+context.h
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/public/c6x/context.h
+END
+cpu.h
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/public/c6x/cpu.h
+END

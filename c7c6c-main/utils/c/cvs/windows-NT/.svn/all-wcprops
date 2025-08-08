@@ -1,0 +1,149 @@
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT
+END
+woe32.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/woe32.c
+END
+pwd.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/pwd.h
+END
+options.h
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/options.h
+END
+waitpid.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/waitpid.c
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/Makefile.in
+END
+ndir.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/ndir.h
+END
+win32.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/win32.c
+END
+run.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/run.c
+END
+ChangeLog
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/ChangeLog
+END
+mkdir.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/mkdir.c
+END
+sockerror.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/sockerror.c
+END
+config.h
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/config.h
+END
+filesubr.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/filesubr.c
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/README
+END
+config.h.in
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/config.h.in
+END
+startserver.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/startserver.c
+END
+rcmd.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/rcmd.c
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/Makefile.am
+END
+pwd.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/pwd.c
+END
+rcmd.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/rcmd.h
+END
+stamp-ch
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/stamp-ch
+END
+ndir.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/ndir.c
+END
+.cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/.cvsignore
+END
+stripslash.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/windows-NT/stripslash.c
+END

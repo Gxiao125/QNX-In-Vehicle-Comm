@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/x86/o
+END
+.cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/x86/o/.cvsignore
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 91
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/x86/o/Makefile
+END

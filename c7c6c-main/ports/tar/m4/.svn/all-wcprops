@@ -1,0 +1,125 @@
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/Makefile.in
+END
+ccstdc.m4
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/ccstdc.m4
+END
+lcmessage.m4
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/lcmessage.m4
+END
+ulonglong.m4
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/ulonglong.m4
+END
+utimes.m4
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/utimes.m4
+END
+d-ino.m4
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/d-ino.m4
+END
+malloc.m4
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/malloc.m4
+END
+progtest.m4
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/progtest.m4
+END
+uintmax_t.m4
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/uintmax_t.m4
+END
+utimbuf.m4
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/utimbuf.m4
+END
+isc-posix.m4
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/isc-posix.m4
+END
+realloc.m4
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/realloc.m4
+END
+utime.m4
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/utime.m4
+END
+gettext.m4
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/gettext.m4
+END
+inttypes_h.m4
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/inttypes_h.m4
+END
+mktime.m4
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/mktime.m4
+END
+largefile.m4
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/largefile.m4
+END
+jm-mktime.m4
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/jm-mktime.m4
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/Makefile.am
+END
+xstrtoumax.m4
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/m4/xstrtoumax.m4
+END

@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/proc/mips/le.tx79
+END
+.cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/proc/mips/le.tx79/.cvsignore
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/proc/mips/le.tx79/Makefile
+END

@@ -1,0 +1,55 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/services/system/public
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-11-01T13:52:40.885758Z
+157177
+bstecher
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+arm
+dir
+
+c6x
+dir
+
+kernel
+dir
+
+ppc
+dir
+
+x86
+dir
+
+mips
+dir
+
+sh
+dir
+
+hw
+dir
+
+sys
+dir
+

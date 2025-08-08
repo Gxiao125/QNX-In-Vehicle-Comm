@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/ppc
+END
+__my_thread_exit.s
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/ppc/__my_thread_exit.s
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/ppc/Makefile
+END

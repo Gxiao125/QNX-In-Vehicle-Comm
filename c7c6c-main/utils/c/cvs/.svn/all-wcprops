@@ -1,0 +1,275 @@
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/repos/coreos_pub/!svn/ver/154529/trunk/utils/c/cvs
+END
+cvs-format.el
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/cvs-format.el
+END
+configure
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/configure
+END
+cvsnt.dsp
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/cvsnt.dsp
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/Makefile.in
+END
+AUTHORS
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/AUTHORS
+END
+depcomp
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/depcomp
+END
+compile
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/compile
+END
+cvsnt.dsw
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/cvsnt.dsw
+END
+ChangeLog.zoo
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/ChangeLog.zoo
+END
+module.tmpl
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/module.tmpl
+END
+BUGS
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/BUGS
+END
+mdate-sh
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/mdate-sh
+END
+INSTALL
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/INSTALL
+END
+COPYING
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/COPYING
+END
+NEWS
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/NEWS
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/Makefile
+END
+.cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/.cvsignore
+END
+stamp-h.in
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/stamp-h.in
+END
+build-hooks
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/154529/trunk/utils/c/cvs/build-hooks
+END
+mkinstalldirs
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/mkinstalldirs
+END
+owner.qpg
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/owner.qpg
+END
+package.qpg
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/package.qpg
+END
+MINOR-BUGS
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/MINOR-BUGS
+END
+cvs.spec
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/cvs.spec
+END
+configure.in
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/configure.in
+END
+ChangeLog
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/ChangeLog
+END
+DEVEL-CVS
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/DEVEL-CVS
+END
+PROJECTS
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/PROJECTS
+END
+cvs.spec.in
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/cvs.spec.in
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/README
+END
+acconfig.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/acconfig.h
+END
+config.h.in
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/config.h.in
+END
+README.VMS
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/README.VMS
+END
+TESTS
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/TESTS
+END
+HACKING
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/HACKING
+END
+cvsnt.mak
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/cvsnt.mak
+END
+TODO
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/TODO
+END
+acinclude.m4
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/acinclude.m4
+END
+FAQ
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/FAQ
+END
+missing
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/missing
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/Makefile.am
+END
+build.com
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/build.com
+END
+COPYING.LIB
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/COPYING.LIB
+END
+aclocal.m4
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/aclocal.m4
+END
+install-sh
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/install-sh
+END

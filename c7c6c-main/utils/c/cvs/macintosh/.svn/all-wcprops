@@ -1,0 +1,131 @@
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh
+END
+pwd.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/pwd.h
+END
+macos_filesys.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/macos_filesys.c
+END
+options.h
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/options.h
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/Makefile.in
+END
+services
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/services
+END
+ae_if.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/ae_if.c
+END
+run.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/run.c
+END
+maccvs.pch
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/maccvs.pch
+END
+ChangeLog
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/ChangeLog
+END
+config.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/config.h
+END
+filesubr.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/filesubr.c
+END
+MacCVS68k.sit.hqx
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/MacCVS68k.sit.hqx
+END
+mac_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/mac_init.c
+END
+server_if.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/server_if.c
+END
+rcmd.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/rcmd.c
+END
+README.MacCVS
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/README.MacCVS
+END
+AE_example.pl
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/AE_example.pl
+END
+pwd.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/pwd.c
+END
+mac_config.h
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/mac_config.h
+END
+maccvs.r
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/maccvs.r
+END
+MacCVSPPC.sit.hqx
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/macintosh/MacCVSPPC.sit.hqx
+END

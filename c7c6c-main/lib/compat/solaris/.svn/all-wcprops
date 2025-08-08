@@ -1,0 +1,65 @@
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/compat/solaris
+END
+_fullpath.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/compat/solaris/_fullpath.c
+END
+strupr.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/compat/solaris/strupr.c
+END
+strlcpy.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/compat/solaris/strlcpy.c
+END
+strsep.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/compat/solaris/strsep.c
+END
+setenv.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/compat/solaris/setenv.c
+END
+openbsd_dirname.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/compat/solaris/openbsd_dirname.c
+END
+flushall.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/compat/solaris/flushall.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/compat/solaris/Makefile
+END
+strlwr.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/compat/solaris/strlwr.c
+END
+strmode.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/compat/solaris/strmode.c
+END

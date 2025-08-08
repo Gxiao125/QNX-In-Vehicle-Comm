@@ -1,0 +1,89 @@
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/157117/trunk/services/tracelogger
+END
+cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tracelogger/cvsignore
+END
+kernel_if.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/157117/trunk/services/tracelogger/kernel_if.c
+END
+tracelogger.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/157117/trunk/services/tracelogger/tracelogger.c
+END
+module.tmpl
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tracelogger/module.tmpl
+END
+package.qpg
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tracelogger/package.qpg
+END
+utils.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tracelogger/utils.c
+END
+.project
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tracelogger/.project
+END
+kernel_if.h
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/157117/trunk/services/tracelogger/kernel_if.h
+END
+kevfile.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tracelogger/kevfile.c
+END
+utils.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tracelogger/utils.h
+END
+tracelogger.use
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/157117/trunk/services/tracelogger/tracelogger.use
+END
+kevfile.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tracelogger/kevfile.h
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tracelogger/Makefile
+END
+common.mk
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/tracelogger/common.mk
+END

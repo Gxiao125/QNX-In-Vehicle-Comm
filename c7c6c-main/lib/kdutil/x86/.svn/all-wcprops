@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/x86
+END
+cpu_kdintl.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/x86/cpu_kdintl.h
+END
+cpu_map.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/x86/cpu_map.c
+END
+cpu_save_extra.S
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/x86/cpu_save_extra.S
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/x86/Makefile
+END
+startnext.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/x86/startnext.c
+END
+cpu_get_cpunum.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/x86/cpu_get_cpunum.c
+END

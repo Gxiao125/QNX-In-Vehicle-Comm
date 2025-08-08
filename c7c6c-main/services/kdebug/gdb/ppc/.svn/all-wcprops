@@ -1,0 +1,71 @@
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/154853/trunk/services/kdebug/gdb/ppc
+END
+kdbgcpu.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/154853/trunk/services/kdebug/gdb/ppc/kdbgcpu.c
+END
+ppc_booke.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/ppc/ppc_booke.c
+END
+kdbgcpu.h
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/154853/trunk/services/kdebug/gdb/ppc/kdbgcpu.h
+END
+ppc_400.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/ppc/ppc_400.c
+END
+ppc_600.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/ppc/ppc_600.c
+END
+ppc_800.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/ppc/ppc_800.c
+END
+traps.s
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/ppc/traps.s
+END
+cpu_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/ppc/cpu_init.c
+END
+ppc_900.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/ppc/ppc_900.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/ppc/Makefile
+END
+_start.s
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/ppc/_start.s
+END

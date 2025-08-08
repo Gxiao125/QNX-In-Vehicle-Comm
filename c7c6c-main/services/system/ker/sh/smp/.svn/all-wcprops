@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/sh/smp
+END
+init_smp.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/sh/smp/init_smp.c
+END
+atomic_add.s
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/sh/smp/atomic_add.s
+END
+atomic_sub.s
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/sh/smp/atomic_sub.s
+END
+smp_get_cpunum.s
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/sh/smp/smp_get_cpunum.s
+END
+atomic_set.s
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/sh/smp/atomic_set.s
+END
+smp_send_ipi.s
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/sh/smp/smp_send_ipi.s
+END
+_smpstart.s
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/sh/smp/_smpstart.s
+END
+atomic_clr.s
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/sh/smp/atomic_clr.s
+END
+atomic_toggle.s
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/sh/smp/atomic_toggle.s
+END

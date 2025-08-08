@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/test/testcurs
+END
+testcurs.mk
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/test/testcurs/testcurs.mk
+END
+testcurs.use
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/test/testcurs/testcurs.use
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/test/testcurs/Makefile
+END
+testcurs.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/test/testcurs/testcurs.c
+END

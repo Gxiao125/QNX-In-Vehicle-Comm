@@ -1,0 +1,54 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/ports/tar/solaris-sparc-o
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+GNUmakefile
+file
+
+
+
+
+2007-11-07T00:18:02.000000Z
+23e40f88a2c30a4035571561a5a6f331
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+.cvsignore
+file
+
+
+
+
+2007-11-07T00:18:02.000000Z
+1142d17834cd2f34393d43da8d3c6d49
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

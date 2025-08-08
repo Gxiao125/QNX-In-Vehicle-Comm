@@ -1,0 +1,245 @@
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j
+END
+barrier_destroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/barrier_destroy.c
+END
+pthread_condattr_getclock.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/pthread_condattr_getclock.c
+END
+barrier_attr_setpshared.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/barrier_attr_setpshared.c
+END
+barrier_attr_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/barrier_attr_init.c
+END
+_spin_trylock_v.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/_spin_trylock_v.c
+END
+pthread_condattr_setclock.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/pthread_condattr_setclock.c
+END
+_spin_init_v.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/_spin_init_v.c
+END
+spin_destroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/spin_destroy.c
+END
+pthread_spin_trylock.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/pthread_spin_trylock.c
+END
+_pthread_spin_destroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/_pthread_spin_destroy.c
+END
+barrier_attr_destroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/barrier_attr_destroy.c
+END
+_spin_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/_spin_init.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/Makefile
+END
+spin_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/spin_init.c
+END
+clock_nanosleep.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/clock_nanosleep.c
+END
+timer_getexpstatus.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/timer_getexpstatus.c
+END
+_pthread_spin_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/_pthread_spin_init.c
+END
+pthread_spin_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/pthread_spin_init.c
+END
+typed_mem_open.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/typed_mem_open.c
+END
+_spin_lock_v.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/_spin_lock_v.c
+END
+mem_access_clear.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/mem_access_clear.c
+END
+_spin_destroy_v.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/_spin_destroy_v.c
+END
+_spin_unlock_v.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/_spin_unlock_v.c
+END
+barrier_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/barrier_init.c
+END
+barrier_wait.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/barrier_wait.c
+END
+mem_access_set.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/mem_access_set.c
+END
+pthread_abort.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/pthread_abort.c
+END
+spin_trylock.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/spin_trylock.c
+END
+spin_lock.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/spin_lock.c
+END
+_spin_destroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/_spin_destroy.c
+END
+spin_unlock.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/spin_unlock.c
+END
+mem_offset.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/mem_offset.c
+END
+_pthread_spin_trylock.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/_pthread_spin_trylock.c
+END
+barrier_attr_getpshared.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/barrier_attr_getpshared.c
+END
+_pthread_spin_lock.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/_pthread_spin_lock.c
+END
+mem_get_info.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/mem_get_info.c
+END
+pthread_spin_lock.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/pthread_spin_lock.c
+END
+pthread_spin_destroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/pthread_spin_destroy.c
+END
+_pthread_spin_unlock.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/_pthread_spin_unlock.c
+END
+pthread_spin_unlock.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1j/pthread_spin_unlock.c
+END

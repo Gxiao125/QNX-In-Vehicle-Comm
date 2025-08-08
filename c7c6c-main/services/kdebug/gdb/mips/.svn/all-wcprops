@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/mips
+END
+kdbgcpu.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/mips/kdbgcpu.c
+END
+kdbgcpu.h
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/mips/kdbgcpu.h
+END
+traps.S
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/mips/traps.S
+END
+cpu_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/mips/cpu_init.c
+END
+mapping.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/mips/mapping.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/mips/Makefile
+END
+_start.S
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/kdebug/gdb/mips/_start.S
+END

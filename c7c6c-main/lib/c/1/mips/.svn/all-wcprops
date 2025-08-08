@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/repos/coreos_pub/!svn/ver/154871/trunk/lib/c/1/mips
+END
+sigaction.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1/mips/sigaction.c
+END
+sigstub.S
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/154871/trunk/lib/c/1/mips/sigstub.S
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1/mips/Makefile
+END

@@ -1,0 +1,503 @@
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c
+END
+pthread_rwlock_shared.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_rwlock_shared.c
+END
+pthread_detach.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_detach.c
+END
+pthread_self.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_self.c
+END
+pthread_cond_timedwait.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_cond_timedwait.c
+END
+pthread_kill.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_kill.c
+END
+pthread_setschedprio.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_setschedprio.c
+END
+pthread_cond_destroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_cond_destroy.c
+END
+pthread_mutexattr_gettype.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutexattr_gettype.c
+END
+pthread_attr_getstack.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_getstack.c
+END
+pthread_attr_getschedpolicy.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_getschedpolicy.c
+END
+pthread_rwlockattr_getpshared.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_rwlockattr_getpshared.c
+END
+pthread_mutexattr_settype.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutexattr_settype.c
+END
+pthread_attr_setstack.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_setstack.c
+END
+pthread_mutex_destroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutex_destroy.c
+END
+pthread_attr_setschedpolicy.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_setschedpolicy.c
+END
+pthread_mutexattr_getprotocol.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutexattr_getprotocol.c
+END
+pthread_rwlockattr_setpshared.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_rwlockattr_setpshared.c
+END
+pthread_mutexattr_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutexattr_init.c
+END
+pthread_mutexattr_getprioceiling.c
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutexattr_getprioceiling.c
+END
+pthread_mutexattr_getshared.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutexattr_getshared.c
+END
+pthread_attr_getdetachstate.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_getdetachstate.c
+END
+pthread_attr_destroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_destroy.c
+END
+pthread_rwlock_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_rwlock_init.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/Makefile
+END
+pthread_cancel.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_cancel.c
+END
+pthread_mutex_prioceiling.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutex_prioceiling.c
+END
+pthread_rwlock_exclusive.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_rwlock_exclusive.c
+END
+pthread_mutexattr_setprotocol.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutexattr_setprotocol.c
+END
+pthread_attr_getstacksize.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_getstacksize.c
+END
+pthread_mutexattr_setprioceiling.c
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutexattr_setprioceiling.c
+END
+pthread_sigmask.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_sigmask.c
+END
+pthread_mutexattr_setshared.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutexattr_setshared.c
+END
+pthread_attr_setdetachstate.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_setdetachstate.c
+END
+pthread_attr_getschedparam.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_getschedparam.c
+END
+pthread_condattr_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_condattr_init.c
+END
+pthread_setcancelstate.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_setcancelstate.c
+END
+pthread_create.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_create.c
+END
+pthread_attr_setstacksize.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_setstacksize.c
+END
+pthread_cond_wait.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_cond_wait.c
+END
+pthread_equal.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_equal.c
+END
+pthread_getschedparam.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_getschedparam.c
+END
+pthread_exit.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_exit.c
+END
+pthread_mutex_lock.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutex_lock.c
+END
+pthread_rwlock_unlock.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_rwlock_unlock.c
+END
+pthread_attr_setschedparam.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_setschedparam.c
+END
+pthread_mutex_unlock.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutex_unlock.c
+END
+pthread_setschedparam.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_setschedparam.c
+END
+pthread_mutexattr_getrecursive.c
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutexattr_getrecursive.c
+END
+pthread_getspecific.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_getspecific.c
+END
+pthread_attr_getstackaddr.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_getstackaddr.c
+END
+pthread_attr_getstacklazy.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_getstacklazy.c
+END
+pthread_join.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_join.c
+END
+pthread_mutexattr_setrecursive.c
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutexattr_setrecursive.c
+END
+pthread_setspecific.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_setspecific.c
+END
+pthread_attr_getinheritsched.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_getinheritsched.c
+END
+pthread_attr_getscope.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_getscope.c
+END
+pthread_condattr_shared.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_condattr_shared.c
+END
+pthread_rwlockattr_destroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_rwlockattr_destroy.c
+END
+pthread_cond_broadcast.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_cond_broadcast.c
+END
+pthread_attr_setstackaddr.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_setstackaddr.c
+END
+pthread_key_delete.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_key_delete.c
+END
+pthread_attr_setstacklazy.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_setstacklazy.c
+END
+pthread_key_create.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_key_create.c
+END
+pthread_attr_setinheritsched.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_setinheritsched.c
+END
+pthread_attr_setscope.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_setscope.c
+END
+pthread_rwlockattr_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_rwlockattr_init.c
+END
+pthread_cond_signal.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_cond_signal.c
+END
+pthread_attr_getstackprealloc.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_getstackprealloc.c
+END
+pthread_once.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_once.c
+END
+pthread_mutex_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutex_init.c
+END
+pthread_atfork.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_atfork.c
+END
+pthread_condattr_destroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_condattr_destroy.c
+END
+ttyname_r.c
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/ttyname_r.c
+END
+pthread_attr_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_init.c
+END
+pthread_attr_setstackprealloc.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_setstackprealloc.c
+END
+pthread_setcanceltype.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_setcanceltype.c
+END
+pthread_mutexattr_destroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutexattr_destroy.c
+END
+pthread_cond_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_cond_init.c
+END
+pthread_mutex_trylock.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_mutex_trylock.c
+END
+pthread_rwlock_destroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_rwlock_destroy.c
+END
+pthread_attr_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_attr_default.c
+END
+pthread_key_data.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_key_data.c
+END
+pthread_testcancel.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/1c/pthread_testcancel.c
+END

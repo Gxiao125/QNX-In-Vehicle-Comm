@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153247/trunk/services/devc-ditto
+END
+dmgr_priv.h
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/devc-ditto/dmgr_priv.h
+END
+dmgr.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/devc-ditto/dmgr.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/devc-ditto/Makefile
+END
+devc-ditto.use
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/devc-ditto/devc-ditto.use
+END
+common.mk
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153247/trunk/services/devc-ditto/common.mk
+END
+dmgr_main.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/devc-ditto/dmgr_main.c
+END

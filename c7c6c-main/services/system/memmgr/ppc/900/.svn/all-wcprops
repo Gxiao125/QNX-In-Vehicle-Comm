@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/memmgr/ppc/900
+END
+mem_family.h
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/ppc/900/mem_family.h
+END
+fam_pte.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/memmgr/ppc/900/fam_pte.c
+END

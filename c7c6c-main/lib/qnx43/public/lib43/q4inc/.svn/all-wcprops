@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/qnx43/public/lib43/q4inc
+END
+process.h
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/qnx43/public/lib43/q4inc/process.h
+END
+time.h
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/qnx43/public/lib43/q4inc/time.h
+END
+unicode.h
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/qnx43/public/lib43/q4inc/unicode.h
+END

@@ -1,0 +1,54 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/services/system/memmgr/ppc/900
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-10-18T23:02:19.677247Z
+156323
+mkisel
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+mem_family.h
+file
+
+
+
+
+2007-11-06T15:05:30.000000Z
+143e4feb79b57855845871a867099d17
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+fam_pte.c
+file
+
+
+
+
+2007-11-06T15:05:30.000000Z
+d07d7e61708a4ee84e30fbd50868323b
+2007-10-18T23:02:19.677247Z
+156323
+mkisel
+has-props
+

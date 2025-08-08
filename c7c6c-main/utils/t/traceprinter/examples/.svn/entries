@@ -1,0 +1,101 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/utils/t/traceprinter/examples
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+ker_calls
+dir
+
+module.tmpl
+file
+
+
+
+
+2007-11-06T14:29:42.000000Z
+0d58331dc516c50b33f44dfd01daee7f
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+usr_event_simple
+dir
+
+all_classes
+dir
+
+eh_simple
+dir
+
+one_class
+dir
+
+eh_global
+dir
+
+five_events
+dir
+
+Makefile
+file
+
+
+
+
+2007-11-06T14:29:42.000000Z
+ff4cd9d580489bdabb3ebe3efd04127f
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+README
+file
+
+
+
+
+2007-11-06T14:29:42.000000Z
+7f428c75d2e8d7073a60fc17ceacf4d7
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+common.mk
+file
+
+
+
+
+2007-11-06T14:29:42.000000Z
+fcb276a6d3e55e5c042fc3834c2f7f0b
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

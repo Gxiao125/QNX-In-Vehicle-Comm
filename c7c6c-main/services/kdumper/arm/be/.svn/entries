@@ -1,0 +1,54 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/services/kdumper/arm/be
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+.cvsignore
+file
+
+
+
+
+2007-11-06T15:19:40.000000Z
+1912673287cc8226b59adb973e4a3b24
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+Makefile
+file
+
+
+
+
+2007-11-06T15:19:40.000000Z
+c16873bb196d388a6ab0a2b216874df5
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

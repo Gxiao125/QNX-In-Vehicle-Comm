@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/infocmp
+END
+cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/infocmp/cvsignore
+END
+pinfo.mk
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/infocmp/pinfo.mk
+END
+infocmp.use
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/infocmp/infocmp.use
+END
+infocmp.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/infocmp/infocmp.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/infocmp/Makefile
+END

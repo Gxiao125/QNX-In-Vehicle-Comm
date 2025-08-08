@@ -1,0 +1,86 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/lib/c/support/ppc
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+va_arg.c
+file
+
+
+
+
+2007-11-06T16:08:08.000000Z
+681a35dcc0e883cc2b0a07a492867e81
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+__stackavail.c
+file
+
+
+
+
+2007-11-06T16:08:08.000000Z
+3d12a288ce98b78c7951a7c99ae1b1c9
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+a.be
+dir
+
+so.be
+dir
+
+_CMain.c
+file
+
+
+
+
+2007-11-06T16:08:08.000000Z
+f8b11ddf38bcb08c283d6c1e93612482
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+Makefile
+file
+
+
+
+
+2007-11-06T16:08:08.000000Z
+1d19aaa6d6fa4928a9b5f56508eb4faa
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ppc/400
+END
+init_cpu400.c
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ppc/400/init_cpu400.c
+END
+kernel400.s
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ppc/400/kernel400.s
+END
+intr_critical.s
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ppc/400/intr_critical.s
+END
+vm400.s
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ppc/400/vm400.s
+END
+init_vm400.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ppc/400/init_vm400.c
+END

@@ -1,0 +1,191 @@
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/repos/coreos_pub/!svn/ver/154373/trunk/ports/tar
+END
+configure
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/configure
+END
+Makefile.in
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/Makefile.in
+END
+AUTHORS
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/AUTHORS
+END
+THANKS
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/THANKS
+END
+config.guess
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/config.guess
+END
+config.sub
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/config.sub
+END
+module.tmpl
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/module.tmpl
+END
+BACKLOG
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/BACKLOG
+END
+ABOUT-NLS
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/ABOUT-NLS
+END
+INSTALL
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/INSTALL
+END
+COPYING
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/COPYING
+END
+NEWS
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/NEWS
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/Makefile
+END
+stamp-h.in
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/stamp-h.in
+END
+owner.qpg
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/owner.qpg
+END
+mkinstalldirs
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/mkinstalldirs
+END
+build-hooks
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/154373/trunk/ports/tar/build-hooks
+END
+package.qpg
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/package.qpg
+END
+configure.in
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/configure.in
+END
+ChangeLog
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/ChangeLog
+END
+README
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/README
+END
+acconfig.h
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/acconfig.h
+END
+config.h.in
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/config.h.in
+END
+TODO
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/TODO
+END
+acinclude.m4
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/acinclude.m4
+END
+PORTS
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/PORTS
+END
+Makefile.am
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/Makefile.am
+END
+missing
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/missing
+END
+aclocal.m4
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/aclocal.m4
+END
+rebox.el
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/rebox.el
+END
+install-sh
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/ports/tar/install-sh
+END

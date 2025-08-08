@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/nt
+END
+zlib.dnt
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/nt/zlib.dnt
+END
+Makefile.emx
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/nt/Makefile.emx
+END
+Makefile.gcc
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/nt/Makefile.gcc
+END
+Makefile.nt
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/c/cvs/zlib/nt/Makefile.nt
+END

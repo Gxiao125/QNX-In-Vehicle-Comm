@@ -1,0 +1,419 @@
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc
+END
+iofunc_lock_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_lock_default.c
+END
+iofunc_link.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_link.c
+END
+iofunc_unblock.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_unblock.c
+END
+iofunc_llist_lock.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_llist_lock.c
+END
+iofunc_unlink.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_unlink.c
+END
+_iofunc_open.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/_iofunc_open.c
+END
+_iofunc_create.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/_iofunc_create.c
+END
+iofunc_mknod.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_mknod.c
+END
+iofunc_fdinfo_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_fdinfo_default.c
+END
+iofunc_ocb_detach.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_ocb_detach.c
+END
+iofunc_openfd.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_openfd.c
+END
+iofunc_write_verify.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_write_verify.c
+END
+iofunc_lock_ocb_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_lock_ocb_default.c
+END
+iofunc_sync_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_sync_default.c
+END
+iofunc_devctl.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_devctl.c
+END
+iofunc_attr_lock.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_attr_lock.c
+END
+iofunc_unlock_ocb_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_unlock_ocb_default.c
+END
+iofunc_attr_unlock.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_attr_unlock.c
+END
+_iofunc_lock.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/_iofunc_lock.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/Makefile
+END
+iofunc_chmod.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_chmod.c
+END
+iofunc_notify_trigger.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_notify_trigger.c
+END
+iofunc_power.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_power.c
+END
+iofunc_close_ocb_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_close_ocb_default.c
+END
+iofunc_mmap_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_mmap_default.c
+END
+iofunc_sync_verify.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_sync_verify.c
+END
+iofunc_unblock_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_unblock_default.c
+END
+iofunc_notify.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_notify.c
+END
+iofunc_chown.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_chown.c
+END
+iofunc_space_verify.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_space_verify.c
+END
+iofunc_read_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_read_default.c
+END
+iofunc_openfd_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_openfd_default.c
+END
+iofunc_utime.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_utime.c
+END
+iofunc_devctl_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_devctl_default.c
+END
+iofunc_notify_remove.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_notify_remove.c
+END
+iofunc_ocb_attach.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_ocb_attach.c
+END
+iofunc_client_info.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_client_info.c
+END
+iofunc_readlink.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_readlink.c
+END
+_iofunc_misc.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/_iofunc_misc.c
+END
+iofunc_attr_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_attr_init.c
+END
+iofunc_write_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_write_default.c
+END
+iofunc_chmod_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_chmod_default.c
+END
+iofunc_power_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_power_default.c
+END
+iofunc_open.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_open.c
+END
+iofunc_pathconf.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_pathconf.c
+END
+iofunc_lseek.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_lseek.c
+END
+iofunc_stat.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_stat.c
+END
+iofunc_close_dup.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_close_dup.c
+END
+iofunc_attr_trylock.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_attr_trylock.c
+END
+iofunc_chown_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_chown_default.c
+END
+iofunc_utime_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_utime_default.c
+END
+iofunc_lock.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_lock.c
+END
+iofunc_check_access.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_check_access.c
+END
+iofunc_read_verify.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_read_verify.c
+END
+iofunc_time_update.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_time_update.c
+END
+iofunc_lock_calloc.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_lock_calloc.c
+END
+iofunc_fdinfo.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_fdinfo.c
+END
+iofunc_open_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_open_default.c
+END
+iofunc_sleepon.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_sleepon.c
+END
+iofunc_pathconf_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_pathconf_default.c
+END
+iofunc_lseek_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_lseek_default.c
+END
+iofunc_rename.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_rename.c
+END
+iofunc_sync.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_sync.c
+END
+iofunc_func_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_func_init.c
+END
+iofunc_stat_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_stat_default.c
+END
+iofunc_ocb_calloc.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_ocb_calloc.c
+END
+iofunc_close_dup_default.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_close_dup_default.c
+END
+iofunc_close_ocb.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_close_ocb.c
+END
+iofunc_mmap.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/iofunc/iofunc_mmap.c
+END

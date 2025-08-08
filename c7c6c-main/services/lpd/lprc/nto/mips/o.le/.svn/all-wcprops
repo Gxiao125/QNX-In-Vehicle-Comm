@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/lpd/lprc/nto/mips/o.le
+END
+.cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/lpd/lprc/nto/mips/o.le/.cvsignore
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/lpd/lprc/nto/mips/o.le/Makefile
+END

@@ -1,0 +1,86 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/lib/kdutil/arm
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+a.le
+dir
+
+cpu_kdintl.h
+file
+
+
+
+
+2007-11-06T16:13:00.000000Z
+d41d8cd98f00b204e9800998ecf8427e
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+a.be
+dir
+
+cpu_map.c
+file
+
+
+
+
+2007-11-06T16:13:00.000000Z
+ead1098b72467b3732333f16a90a0cf3
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+Makefile
+file
+
+
+
+
+2007-11-06T16:13:00.000000Z
+24afd7a39abca0ecdd3535316e96cd37
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+cpu_get_cpunum.c
+file
+
+
+
+
+2007-11-06T16:13:00.000000Z
+8ea535363404b50739cda984d40aa5fa
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

@@ -1,0 +1,16 @@
+K 10
+svn:ignore
+V 63
+Makefile
+config.*
+doc
+intl
+lib
+m4
+po
+scripts
+src
+stamp-h
+tests
+
+END

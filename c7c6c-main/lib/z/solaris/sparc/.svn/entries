@@ -1,0 +1,44 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/lib/z/solaris/sparc
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+a
+dir
+
+Makefile
+file
+
+
+
+
+2007-11-07T00:12:48.000000Z
+1d19aaa6d6fa4928a9b5f56508eb4faa
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

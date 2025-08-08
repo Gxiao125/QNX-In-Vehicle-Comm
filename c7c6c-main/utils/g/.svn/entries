@@ -1,0 +1,47 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/utils/g
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-10-25T19:07:53.453352Z
+156800
+cburgess
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+gawk
+dir
+
+gzip
+dir
+
+Makefile
+file
+
+
+
+
+2007-11-06T14:49:24.000000Z
+ab160e6b2aa92cd9a853a9912945f7c4
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

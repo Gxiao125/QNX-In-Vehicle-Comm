@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/proc/mips/be.r3k
+END
+.cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/proc/mips/be.r3k/.cvsignore
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/proc/mips/be.r3k/Makefile
+END

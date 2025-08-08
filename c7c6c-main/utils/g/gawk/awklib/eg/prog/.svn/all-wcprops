@@ -1,0 +1,101 @@
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog
+END
+egrep.awk
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/egrep.awk
+END
+labels.awk
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/labels.awk
+END
+wc.awk
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/wc.awk
+END
+extract.awk
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/extract.awk
+END
+uniq.awk
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/uniq.awk
+END
+tee.awk
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/tee.awk
+END
+awksed.awk
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/awksed.awk
+END
+histsort.awk
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/histsort.awk
+END
+dupword.awk
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/dupword.awk
+END
+wordfreq.awk
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/wordfreq.awk
+END
+igawk.sh
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/igawk.sh
+END
+cut.awk
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/cut.awk
+END
+split.awk
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/split.awk
+END
+alarm.awk
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/alarm.awk
+END
+id.awk
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/id.awk
+END
+translate.awk
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/prog/translate.awk
+END

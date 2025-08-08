@@ -1,0 +1,53 @@
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/ppc
+END
+ppcbke_tlb_e500.s
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/ppc/ppcbke_tlb_e500.s
+END
+cpu_kdintl.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/ppc/cpu_kdintl.h
+END
+cpu_map.c
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/ppc/cpu_map.c
+END
+ppc400_tlb.s
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/ppc/ppc400_tlb.s
+END
+cpu_save_extra.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/ppc/cpu_save_extra.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/ppc/Makefile
+END
+ppcbke_tlb_ibm.s
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/ppc/ppcbke_tlb_ibm.s
+END
+cpu_get_cpunum.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/kdutil/ppc/cpu_get_cpunum.c
+END

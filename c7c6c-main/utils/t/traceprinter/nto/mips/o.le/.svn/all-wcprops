@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/nto/mips/o.le
+END
+.cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/nto/mips/o.le/.cvsignore
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 87
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/nto/mips/o.le/Makefile
+END

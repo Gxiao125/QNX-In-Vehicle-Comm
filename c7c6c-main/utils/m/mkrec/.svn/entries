@@ -1,0 +1,131 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/utils/m/mkrec
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+linux
+dir
+
+cvsignore
+file
+
+
+
+
+2007-11-06T14:50:04.000000Z
+ca19d14967c264ff6d713bb1918c8056
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+nto
+dir
+
+module.tmpl
+file
+
+
+
+
+2007-11-06T14:50:04.000000Z
+a1d03b4086d609717a5a72bcbe228564
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+owner.qpg
+file
+
+
+
+
+2007-11-06T14:50:04.000000Z
+8040f590db5682134176522819cd42ad
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+package.qpg
+file
+
+
+
+
+2007-11-06T14:50:04.000000Z
+489f194da870f765316646a01933276d
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+win32
+dir
+
+mkrec.c
+file
+
+
+
+
+2007-11-06T14:50:04.000000Z
+498e5978203efc1a8f9aff451f8d2879
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+solaris
+dir
+
+Makefile
+file
+
+
+
+
+2007-11-06T14:50:04.000000Z
+299b40fa39558b931653222b90ced33b
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+common.mk
+file
+
+
+
+
+2007-11-06T14:50:04.000000Z
+ad7e507c21e4b6fa61e919692932fe6d
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reg/Obsolete
+END
+exp.in
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reg/Obsolete/exp.in
+END
+log.awk
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reg/Obsolete/log.awk
+END
+exp.good
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reg/Obsolete/exp.good
+END
+log.in
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reg/Obsolete/log.in
+END
+log.good
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reg/Obsolete/log.good
+END
+exp.awk
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/test/reg/Obsolete/exp.awk
+END

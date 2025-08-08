@@ -1,0 +1,107 @@
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/157074/trunk/services/system/pathmgr
+END
+pathmgr_resolve.c
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/pathmgr/pathmgr_resolve.c
+END
+pathmgr_node.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/pathmgr/pathmgr_node.c
+END
+devnull.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/pathmgr/devnull.c
+END
+pathmgr_netmgr_pid.c
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/pathmgr/pathmgr_netmgr_pid.c
+END
+imagefs.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/pathmgr/imagefs.c
+END
+pathmgr_node.h
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/pathmgr/pathmgr_node.h
+END
+devmem.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/157074/trunk/services/system/pathmgr/devmem.c
+END
+devzero.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/pathmgr/devzero.c
+END
+devtty.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/pathmgr/devtty.c
+END
+pathmgr_link.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/pathmgr/pathmgr_link.c
+END
+devtext.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/pathmgr/devtext.c
+END
+pathmgr_open.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/156315/trunk/services/system/pathmgr/pathmgr_open.c
+END
+pathmgr_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/pathmgr/pathmgr_init.c
+END
+pathmgr_object.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/pathmgr/pathmgr_object.c
+END
+namedsem.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/pathmgr/namedsem.c
+END
+procfs.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/pathmgr/procfs.c
+END
+pathmgr_object.h
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/pathmgr/pathmgr_object.h
+END

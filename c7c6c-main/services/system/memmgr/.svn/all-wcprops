@@ -1,0 +1,365 @@
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/157184/trunk/services/system/memmgr
+END
+pmm.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/pmm.h
+END
+mm_class.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/156858/trunk/services/system/memmgr/mm_class.c
+END
+memmgr_info.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/memmgr_info.c
+END
+vmm.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm.c
+END
+vmm_configure.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm_configure.c
+END
+vmm_swapper.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm_swapper.c
+END
+pmm_msync.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/pmm_msync.c
+END
+mm_sysaddr.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/mm_sysaddr.c
+END
+pmm_mmap.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/memmgr/pmm_mmap.c
+END
+pmm_vaddr_to_memobj.c
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/pmm_vaddr_to_memobj.c
+END
+mm_memref.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/mm_memref.c
+END
+vmm.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/157184/trunk/services/system/memmgr/vmm.h
+END
+memmgr_debug_info.c
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/memmgr_debug_info.c
+END
+vmm_msync.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm_msync.c
+END
+memmgr_ctrl.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/memmgr/memmgr_ctrl.c
+END
+vmm_mmap.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/157184/trunk/services/system/memmgr/vmm_mmap.c
+END
+vmm_vaddr_to_memobj.c
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm_vaddr_to_memobj.c
+END
+mm_internal.h
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/157184/trunk/services/system/memmgr/mm_internal.h
+END
+pmm_resize.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/pmm_resize.c
+END
+vmm_mprotect.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm_mprotect.c
+END
+pmm_pmem_add.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/pmm_pmem_add.c
+END
+vmm_resize.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/memmgr/vmm_resize.c
+END
+memmgr_map.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/memmgr/memmgr_map.c
+END
+mm_pte.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/mm_pte.c
+END
+vmm_debuginfo.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm_debuginfo.c
+END
+vmm_pmem_add.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm_pmem_add.c
+END
+mm_temp_map.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/mm_temp_map.c
+END
+mm_mempart.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/156972/trunk/services/system/memmgr/mm_mempart.c
+END
+vmm_mcreate.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/memmgr/vmm_mcreate.c
+END
+memmgr_tymem.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/156505/trunk/services/system/memmgr/memmgr_tymem.c
+END
+pa.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/memmgr/pa.c
+END
+pmm_mapinfo.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/pmm_mapinfo.c
+END
+mm_memobj.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/memmgr/mm_memobj.c
+END
+pa.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/pa.h
+END
+mm_map.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/155513/trunk/services/system/memmgr/mm_map.c
+END
+pmm_munmap.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/memmgr/pmm_munmap.c
+END
+memmgr_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/memmgr_init.c
+END
+vmm_dup.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/memmgr/vmm_dup.c
+END
+vmm_madvise.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm_madvise.c
+END
+vmm_mapinfo.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm_mapinfo.c
+END
+vmm_validate.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm_validate.c
+END
+pmm_init_mem.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/pmm_init_mem.c
+END
+vmm_munmap.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/memmgr/vmm_munmap.c
+END
+memmgr_shmem.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/memmgr_shmem.c
+END
+memmgr_swap.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/memmgr_swap.c
+END
+pmm_mdestroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/pmm_mdestroy.c
+END
+memmgr_support.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/memmgr_support.c
+END
+vmm_mlock.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm_mlock.c
+END
+vmm_mdestroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm_mdestroy.c
+END
+mm_anmem.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/mm_anmem.c
+END
+vmm_munlock.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm_munlock.c
+END
+mm_reference.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/157184/trunk/services/system/memmgr/mm_reference.c
+END
+pmm.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/pmm.c
+END
+mm_rlimit.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/mm_rlimit.c
+END
+memmgr_offset.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/memmgr_offset.c
+END
+vmm_fault.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/157123/trunk/services/system/memmgr/vmm_fault.c
+END
+vmm_memobj_phys.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm_memobj_phys.c
+END
+vmm_vaddrinfo.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/vmm_vaddrinfo.c
+END
+mm_colour.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/memmgr/mm_colour.c
+END
+memmgr_fd.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/memmgr/memmgr_fd.c
+END

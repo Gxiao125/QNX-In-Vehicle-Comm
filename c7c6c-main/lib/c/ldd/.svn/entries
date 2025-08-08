@@ -1,0 +1,134 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/lib/c/ldd
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-09-28T13:52:49.343351Z
+155047
+cburgess
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+arm
+dir
+
+relocs.ci
+file
+
+
+
+
+2007-11-06T16:03:36.000000Z
+fc3a91aa8d5460c27866e80b1bad6842
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+ppc
+dir
+
+ldd.c
+file
+
+
+
+
+2007-11-06T16:03:36.000000Z
+e463b32b4d509bd82d9d6825fe2816fb
+2007-09-28T13:52:49.343351Z
+155047
+cburgess
+has-props
+
+x86
+dir
+
+mips
+dir
+
+ldd_mod.h
+file
+
+
+
+
+2007-11-06T16:03:36.000000Z
+744c2d794e36454c2e3755aac92d9812
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+ldd.h
+file
+
+
+
+
+2007-11-06T16:03:36.000000Z
+2d09846cbf9bbd1e292c5eb4910e2a00
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+sh
+dir
+
+dladdr.c
+file
+
+
+
+
+2007-11-06T16:03:36.000000Z
+44dfaf4b0a5a97013c5ed72d720487bf
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+Makefile
+file
+
+
+
+
+2007-11-06T16:03:36.000000Z
+ae9a45f3fff9eb9f9bee8be309d7a682
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+externs.h
+file
+
+
+
+
+2007-11-06T16:03:36.000000Z
+e4056b6f7bc5a4883ab117c5e71bef5e
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

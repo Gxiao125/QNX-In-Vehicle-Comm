@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/154853/trunk/services/system/proc/mips
+END
+clean.timestamp
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153681/trunk/services/system/proc/mips/clean.timestamp
+END
+special_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/proc/mips/special_init.c
+END
+cpudeps.h
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/proc/mips/cpudeps.h
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/proc/mips/Makefile
+END
+cpu.mk
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/154853/trunk/services/system/proc/mips/cpu.mk
+END

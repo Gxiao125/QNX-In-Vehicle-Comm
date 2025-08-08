@@ -1,0 +1,54 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/utils/c/cvs/zlib/contrib/asm686
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+README.686
+file
+
+
+
+
+2007-11-06T13:47:50.000000Z
+b892e5050fcd1e4f35f4bdd3c052baea
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+match.S
+file
+
+
+
+
+2007-11-06T13:47:50.000000Z
+333cc17c9afd47fcfa3edb9229f6161d
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

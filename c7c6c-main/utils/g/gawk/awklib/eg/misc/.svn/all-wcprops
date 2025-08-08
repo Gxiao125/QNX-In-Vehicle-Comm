@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/misc
+END
+arraymax.awk
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/misc/arraymax.awk
+END
+arraymax.data
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/misc/arraymax.data
+END
+findpat.data
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/misc/findpat.data
+END
+findpat.sh
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/g/gawk/awklib/eg/misc/findpat.sh
+END

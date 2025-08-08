@@ -1,0 +1,65 @@
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/156816/trunk/services/system/ker/ppc/booke
+END
+alt_kernel.s
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ppc/booke/alt_kernel.s
+END
+exc_vector.c
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ppc/booke/exc_vector.c
+END
+kernel_family.s
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/repos/coreos_pub/!svn/ver/155038/trunk/services/system/ker/ppc/booke/kernel_family.s
+END
+init_vm.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ppc/booke/init_vm.c
+END
+intr_critical.s
+K 25
+svn:wc:ra_dav:version-url
+V 89
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ppc/booke/intr_critical.s
+END
+ppc_watch.c
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/156816/trunk/services/system/ker/ppc/booke/ppc_watch.c
+END
+vm_ibm.s
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ppc/booke/vm_ibm.s
+END
+vm_e500.s
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/154627/trunk/services/system/ker/ppc/booke/vm_e500.s
+END
+config_cpu.c
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/155038/trunk/services/system/ker/ppc/booke/config_cpu.c
+END
+cpu_debug.c
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/156816/trunk/services/system/ker/ppc/booke/cpu_debug.c
+END

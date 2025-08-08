@@ -1,0 +1,23 @@
+K 10
+svn:ignore
+V 127
+src
+zlib
+diff
+man
+tools
+contrib
+windows-NT
+os2
+emx
+vms
+config.log
+config.cache
+config.status
+config.h
+Makefile
+lib
+doc
+stamp-h
+
+END

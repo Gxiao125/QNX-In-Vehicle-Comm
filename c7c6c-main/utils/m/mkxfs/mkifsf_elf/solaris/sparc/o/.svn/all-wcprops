@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkxfs/mkifsf_elf/solaris/sparc/o
+END
+.cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkxfs/mkifsf_elf/solaris/sparc/o/.cvsignore
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 93
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkxfs/mkifsf_elf/solaris/sparc/o/Makefile
+END

@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/all_classes
+END
+cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/all_classes/cvsignore
+END
+instrex.h
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/all_classes/instrex.h
+END
+all_classes.c
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/all_classes/all_classes.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/all_classes/Makefile
+END

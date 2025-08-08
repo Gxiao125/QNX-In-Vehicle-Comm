@@ -1,0 +1,95 @@
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/repos/coreos_pub/!svn/ver/157149/trunk/lib/asyncmsg
+END
+_asyncmsg_handle.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/157149/trunk/lib/asyncmsg/_asyncmsg_handle.c
+END
+asyncmsg_channel_create.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/asyncmsg/asyncmsg_channel_create.c
+END
+asyncmsg_connect_detach.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/asyncmsg/asyncmsg_connect_detach.c
+END
+asyncmsg_malloc.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/asyncmsg/asyncmsg_malloc.c
+END
+asyncmsg_put.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/asyncmsg/asyncmsg_put.c
+END
+common.mk
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/asyncmsg/common.mk
+END
+module.tmpl
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/asyncmsg/module.tmpl
+END
+asyncmsg_connect_attach.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/asyncmsg/asyncmsg_connect_attach.c
+END
+asyncmsg_get.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/157149/trunk/lib/asyncmsg/asyncmsg_get.c
+END
+asyncmsg_channel_destroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/asyncmsg/asyncmsg_channel_destroy.c
+END
+asyncmsg_flush.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/asyncmsg/asyncmsg_flush.c
+END
+asyncmsg_free.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/asyncmsg/asyncmsg_free.c
+END
+asyncmsg_connect_attr.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/asyncmsg/asyncmsg_connect_attr.c
+END
+asyncmsg_priv.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/asyncmsg/asyncmsg_priv.h
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/asyncmsg/Makefile
+END

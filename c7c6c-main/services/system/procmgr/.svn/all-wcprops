@@ -1,0 +1,107 @@
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/procmgr
+END
+procmgr_stack.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/procmgr/procmgr_stack.c
+END
+procmgr_getsetid.c
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/procmgr/procmgr_getsetid.c
+END
+procmgr_coredump.c
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/procmgr/procmgr_coredump.c
+END
+procmgr_umask.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/procmgr/procmgr_umask.c
+END
+procmgr_event.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/procmgr/procmgr_event.c
+END
+procmgr_internal.h
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/procmgr/procmgr_internal.h
+END
+procmgr_session.c
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/procmgr/procmgr_session.c
+END
+procmgr_resource.c
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/procmgr/procmgr_resource.c
+END
+procmgr_spawn.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/procmgr/procmgr_spawn.c
+END
+procmgr_guardian.c
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/procmgr/procmgr_guardian.c
+END
+procmgr_misc.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/procmgr/procmgr_misc.c
+END
+procmgr_termer.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/procmgr/procmgr_termer.c
+END
+procmgr_setpgid.c
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/procmgr/procmgr_setpgid.c
+END
+procmgr_fork.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/procmgr/procmgr_fork.c
+END
+procmgr_daemon.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/procmgr/procmgr_daemon.c
+END
+procmgr_init.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/procmgr/procmgr_init.c
+END
+procmgr_wait.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/procmgr/procmgr_wait.c
+END

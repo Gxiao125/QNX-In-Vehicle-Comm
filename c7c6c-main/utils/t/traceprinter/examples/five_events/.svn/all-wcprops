@@ -1,0 +1,29 @@
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/five_events
+END
+cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/five_events/cvsignore
+END
+instrex.h
+K 25
+svn:wc:ra_dav:version-url
+V 95
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/five_events/instrex.h
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 94
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/five_events/Makefile
+END
+five_events.c
+K 25
+svn:wc:ra_dav:version-url
+V 99
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/t/traceprinter/examples/five_events/five_events.c
+END

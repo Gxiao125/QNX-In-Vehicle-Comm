@@ -1,0 +1,147 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/lib/elf
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-10-23T00:03:41.614247Z
+156515
+rmansfield
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+linux
+dir
+
+nto
+dir
+
+module.tmpl
+file
+
+
+
+
+2007-11-07T00:11:06.000000Z
+6ffe863bf1dc8e62c373980f21db17a5
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+package.qpg
+file
+
+
+
+
+2007-11-07T00:11:06.000000Z
+25b868ab8b38cef76075ed012158f188
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+win32
+dir
+
+libelf.h
+file
+
+
+
+
+2007-11-07T00:11:06.000000Z
+b28f352b04770087cd4247116d98043c
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+libelfswap.c
+file
+
+
+
+
+2007-11-07T00:11:06.000000Z
+364be2d61b8bde886204f75859e7fb87
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+solaris
+dir
+
+dm_pts.h
+file
+
+
+
+
+2007-11-07T00:11:06.000000Z
+a1c27a7bd392f49c432a6afabbf67b55
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+Makefile
+file
+
+
+
+
+2007-11-07T00:11:06.000000Z
+299b40fa39558b931653222b90ced33b
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+public
+dir
+
+common.mk
+file
+
+
+
+
+2007-11-07T00:11:06.000000Z
+8a171d454c0cd27ec0bf86c93f9d6514
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+libelf.c
+file
+
+
+
+
+2007-11-07T00:11:06.000000Z
+d8b7e083cfd49fbc9694f8e0a42ef676
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

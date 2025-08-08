@@ -1,0 +1,71 @@
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/atomic/x86
+END
+atomic_add_value.S
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/atomic/x86/atomic_add_value.S
+END
+atomic_sub_value.S
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/atomic/x86/atomic_sub_value.S
+END
+atomic_set_value.S
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/atomic/x86/atomic_set_value.S
+END
+atomic_add.S
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/atomic/x86/atomic_add.S
+END
+atomic_sub.S
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/atomic/x86/atomic_sub.S
+END
+atomic_set.S
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/atomic/x86/atomic_set.S
+END
+atomic_clr_value.S
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/atomic/x86/atomic_clr_value.S
+END
+atomic_toggle_value.S
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/atomic/x86/atomic_toggle_value.S
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/atomic/x86/Makefile
+END
+atomic_clr.S
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/atomic/x86/atomic_clr.S
+END
+atomic_toggle.S
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/atomic/x86/atomic_toggle.S
+END

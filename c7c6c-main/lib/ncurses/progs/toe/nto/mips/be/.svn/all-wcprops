@@ -1,0 +1,17 @@
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/toe/nto/mips/be
+END
+.cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/toe/nto/mips/be/.cvsignore
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/ncurses/progs/toe/nto/mips/be/Makefile
+END

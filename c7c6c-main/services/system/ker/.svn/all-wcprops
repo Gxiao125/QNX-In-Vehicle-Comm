@@ -1,0 +1,707 @@
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/157350/trunk/services/system/ker
+END
+kerext_page.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kerext_page.c
+END
+emm_init_mem.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/emm_init_mem.c
+END
+kerext_idle.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kerext_idle.c
+END
+nano_asyncmsg.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/157350/trunk/services/system/ker/nano_asyncmsg.c
+END
+kerext_process.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/156505/trunk/services/system/ker/kerext_process.c
+END
+nano_debug.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_debug.c
+END
+nano_kerdebug.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_kerdebug.c
+END
+smm_validate.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_validate.c
+END
+nano_misc.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_misc.c
+END
+kerext_debug.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kerext_debug.c
+END
+nano_xfer_check.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_xfer_check.c
+END
+smm_map_xfer.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_map_xfer.c
+END
+smm_debuginfo.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_debuginfo.c
+END
+ker_ring0.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ker_ring0.c
+END
+nano_object.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_object.c
+END
+ker_timer.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ker_timer.c
+END
+smm_mdestroy.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_mdestroy.c
+END
+_main.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/_main.c
+END
+dbg_rec.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/dbg_rec.c
+END
+kerext_mempart.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/156972/trunk/services/system/ker/kerext_mempart.c
+END
+nano_xfer_pulse.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_xfer_pulse.c
+END
+ker_connect.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ker_connect.c
+END
+ker_clock.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ker_clock.c
+END
+nano_event.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_event.c
+END
+miniproc_start.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/ker/miniproc_start.c
+END
+cpu_debug.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/cpu_debug.c
+END
+ker_nop.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ker_nop.c
+END
+kerext_bind.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kerext_bind.c
+END
+kmain.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/ker/kmain.c
+END
+ker_trace.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/ker/ker_trace.c
+END
+nano_conf.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_conf.c
+END
+kerargs.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kerargs.h
+END
+smm_dup.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_dup.c
+END
+ker_fastmsg.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/157350/trunk/services/system/ker/ker_fastmsg.c
+END
+ker_thread.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ker_thread.c
+END
+smp_send_ipi.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smp_send_ipi.c
+END
+smm_mprotect.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_mprotect.c
+END
+nano_vector.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_vector.c
+END
+kerext_misc.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kerext_misc.c
+END
+kgetopt.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kgetopt.c
+END
+ker_signal.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/154836/trunk/services/system/ker/ker_signal.c
+END
+ker_sys.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ker_sys.c
+END
+smm_mlock.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_mlock.c
+END
+nano_thread.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/ker/nano_thread.c
+END
+miniproc_image.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/miniproc_image.c
+END
+kerext_limits.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kerext_limits.c
+END
+smm_munlock.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_munlock.c
+END
+nano_lookup.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_lookup.c
+END
+smm_fault.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_fault.c
+END
+ker_bad.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ker_bad.c
+END
+smm_memobj_phys.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_memobj_phys.c
+END
+nano_signal.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/155176/trunk/services/system/ker/nano_signal.c
+END
+nano_cred.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_cred.c
+END
+nano_xfer_cpy.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_xfer_cpy.c
+END
+smm_swapper.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_swapper.c
+END
+smm_configure.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_configure.c
+END
+nano_memphys.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_memphys.c
+END
+nano_message.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/157350/trunk/services/system/ker/nano_message.c
+END
+smp_flush_tlb.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smp_flush_tlb.c
+END
+nano_sched.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/157350/trunk/services/system/ker/nano_sched.c
+END
+kexterns.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kexterns.c
+END
+smm_msync.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_msync.c
+END
+nano_interrupt.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_interrupt.c
+END
+mdriver.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/mdriver.c
+END
+asmoff.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/156816/trunk/services/system/ker/asmoff.c
+END
+init_objects.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/ker/init_objects.c
+END
+idle.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/ker/idle.c
+END
+nano_xfer_len.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_xfer_len.c
+END
+kerext_cpumode.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kerext_cpumode.c
+END
+nano_query.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_query.c
+END
+init_nto.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/init_nto.c
+END
+kerext_cache.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kerext_cache.c
+END
+nano_xfer_msg.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_xfer_msg.c
+END
+smp_get_cpunum.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smp_get_cpunum.c
+END
+nano_fp_emu.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_fp_emu.c
+END
+kerext_query.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kerext_query.c
+END
+ker_net.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ker_net.c
+END
+emm_mmap.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/ker/emm_mmap.c
+END
+ktest.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ktest.c
+END
+kermacros.h
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/157350/trunk/services/system/ker/kermacros.h
+END
+nano_timer.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_timer.c
+END
+smm_mcreate.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_mcreate.c
+END
+walk_asinfo.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/walk_asinfo.c
+END
+kerext_cred.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kerext_cred.c
+END
+module_list.S
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/module_list.S
+END
+nano_pulse.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/157350/trunk/services/system/ker/nano_pulse.c
+END
+emm_pmem_add.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/emm_pmem_add.c
+END
+nano_connect.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_connect.c
+END
+smm_madvise.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_madvise.c
+END
+nano_alloc.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/ker/nano_alloc.c
+END
+kertrace.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kertrace.h
+END
+smm_mapinfo.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_mapinfo.c
+END
+nano_clock.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/155349/trunk/services/system/ker/nano_clock.c
+END
+smm_aspace.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_aspace.c
+END
+ker_channel.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ker_channel.c
+END
+nano_trace.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_trace.c
+END
+kerproto.h
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kerproto.h
+END
+kerext_reboot.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kerext_reboot.c
+END
+kprintf.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/ker/kprintf.c
+END
+ker_sync.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/ker/ker_sync.c
+END
+smm_resize.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_resize.c
+END
+nano_xfer.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_xfer.c
+END
+kerext_trace.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kerext_trace.c
+END
+nano_specret.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/157350/trunk/services/system/ker/nano_specret.c
+END
+ker_call_table.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ker_call_table.c
+END
+ker_message.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/157350/trunk/services/system/ker/ker_message.c
+END
+nano_smp_interrupt.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_smp_interrupt.c
+END
+nano_syspage.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/nano_syspage.c
+END
+kerext_stack.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/kerext_stack.c
+END
+ker_sched.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ker_sched.c
+END
+nano_sync.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/157318/trunk/services/system/ker/nano_sync.c
+END
+smm_vaddrinfo.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/smm_vaddrinfo.c
+END
+emm_vaddr_to_memobj.c
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/emm_vaddr_to_memobj.c
+END
+emm_munmap.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/ker/emm_munmap.c
+END
+shutdown_nto.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/shutdown_nto.c
+END
+externs.h
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/156323/trunk/services/system/ker/externs.h
+END
+ker_interrupt.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/system/ker/ker_interrupt.c
+END

@@ -1,0 +1,176 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/lib/ncurses/progs
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+tic
+dir
+
+tset
+dir
+
+MKtermsort.sh
+file
+
+
+
+
+2007-11-06T15:38:08.000000Z
+9f383e7a04dcffe28c049e92f86cb871
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+Makefile.in
+file
+
+
+
+
+2007-11-06T15:38:08.000000Z
+b896900340cca852f5156a4c500feb49
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+clear
+dir
+
+toe
+dir
+
+infocmp
+dir
+
+tput
+dir
+
+common.mk
+file
+
+
+
+
+2007-11-06T15:38:08.000000Z
+be75ae3dadef73dc328c38fbff16e954
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+progs.priv.h
+file
+
+
+
+
+2007-11-06T15:38:08.000000Z
+6ef35d323a1ef50063adb72776c0fb0e
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+termsort.c
+file
+
+
+
+
+2007-11-06T15:38:08.000000Z
+493c54dcb46103f8b93ded67fd937731
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+capconvert
+file
+
+
+
+
+2007-11-06T15:38:08.000000Z
+7c9ea0944d789e429d075a1b921fa173
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+dump_entry.c
+file
+
+
+
+
+2007-11-06T15:38:08.000000Z
+197924abe3fd32d8f7fad119731fceca
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+modules
+file
+
+
+
+
+2007-11-06T15:38:08.000000Z
+d55016ef1e28749af8c6f929c103190a
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+dump_entry.h
+file
+
+
+
+
+2007-11-06T15:38:08.000000Z
+ec1657dddcdc8bcb0a6f7cbd76f14c04
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+Makefile
+file
+
+
+
+
+2007-11-06T15:38:08.000000Z
+7db9b51c1117b7ef7ae31c4641b63288
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

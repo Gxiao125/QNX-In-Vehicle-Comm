@@ -1,0 +1,121 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/lib/mq
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+arm
+dir
+
+module.tmpl
+file
+
+
+
+
+2007-11-07T00:13:10.000000Z
+33e519de7f3546a30892f544c247c4cc
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+owner.qpg
+file
+
+
+
+
+2007-11-07T00:13:10.000000Z
+36e16799925ad524f7e1496671e5d3a7
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+package.qpg
+file
+
+
+
+
+2007-11-07T00:13:10.000000Z
+315439202d901cfd6fd9147036e6c833
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+ppc
+dir
+
+x86
+dir
+
+mips
+dir
+
+sh
+dir
+
+Makefile
+file
+
+
+
+
+2007-11-07T00:13:10.000000Z
+ae9a45f3fff9eb9f9bee8be309d7a682
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+common.mk
+file
+
+
+
+
+2007-11-07T00:13:10.000000Z
+f768355e7263735439f24356f7dd1f28
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+mq.c
+file
+
+
+
+
+2007-11-07T00:13:10.000000Z
+c14670fe239b419e77a2154875d259c4
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

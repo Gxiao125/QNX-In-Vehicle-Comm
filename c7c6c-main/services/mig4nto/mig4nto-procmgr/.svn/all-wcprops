@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr
+END
+cvsignore
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/cvsignore
+END
+owner.qpg
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/owner.qpg
+END
+name.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/name.c
+END
+package.qpg
+K 25
+svn:wc:ra_dav:version-url
+V 88
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/package.qpg
+END
+proxy.c
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/proxy.c
+END
+mig4nto-procmgr.use
+K 25
+svn:wc:ra_dav:version-url
+V 96
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/mig4nto-procmgr.use
+END
+main.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/main.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/Makefile
+END
+common.mk
+K 25
+svn:wc:ra_dav:version-url
+V 86
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/services/mig4nto/mig4nto-procmgr/common.mk
+END

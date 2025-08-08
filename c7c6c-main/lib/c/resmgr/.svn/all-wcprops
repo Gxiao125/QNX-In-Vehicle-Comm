@@ -1,0 +1,269 @@
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/repos/coreos_pub/!svn/ver/155997/trunk/lib/c/resmgr
+END
+_resmgr_link_query.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_link_query.c
+END
+_resmgr_io_func.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_io_func.c
+END
+resmgr_msgread.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_msgread.c
+END
+resmgr_devino.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_devino.c
+END
+_resmgr_dup_handler.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_dup_handler.c
+END
+_resmgr_connect_handler.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_connect_handler.c
+END
+_resmgr_mmap_handler.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_mmap_handler.c
+END
+resmgr_msgwritev.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_msgwritev.c
+END
+_resmgr_handle_grow.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_handle_grow.c
+END
+_resmgr_link_handler.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_link_handler.c
+END
+_resmgr_link_free.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_link_free.c
+END
+resmgr_open_bind.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_open_bind.c
+END
+resmgr_start.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_start.c
+END
+_resmgr_access.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_access.c
+END
+_resmgr_close_handler.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_close_handler.c
+END
+_resmgr_ocb.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_ocb.c
+END
+_resmgr_io_handler.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_io_handler.c
+END
+_resmgr_iofuncs.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_iofuncs.c
+END
+_resmgr_link_alloc.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_link_alloc.c
+END
+_resmgr_thread.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/155997/trunk/lib/c/resmgr/_resmgr_thread.c
+END
+_resmgr_openfd_handler.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_openfd_handler.c
+END
+resmgr_data.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_data.c
+END
+resmgr_pulse_attach.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_pulse_attach.c
+END
+_resmgr_handler.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/155997/trunk/lib/c/resmgr/_resmgr_handler.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/Makefile
+END
+_resmgr_unbind.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_unbind.c
+END
+resmgr_unbind.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_unbind.c
+END
+resmgr_again.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_again.c
+END
+resmgr_pathname_attach.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_pathname_attach.c
+END
+_resmgr_disconnect_handler.c
+K 25
+svn:wc:ra_dav:version-url
+V 85
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_disconnect_handler.c
+END
+resmgr_handle_tune.c
+K 25
+svn:wc:ra_dav:version-url
+V 77
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_handle_tune.c
+END
+_resmgr_unblock_handler.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_unblock_handler.c
+END
+_resmgr_handle.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_handle.c
+END
+resmgr_pathname.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_pathname.c
+END
+resmgr_endian.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_endian.c
+END
+_resmgr_mount_handler.c
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_mount_handler.c
+END
+resmgr_pulse_detach.c
+K 25
+svn:wc:ra_dav:version-url
+V 78
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_pulse_detach.c
+END
+resmgr_msgwrite.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_msgwrite.c
+END
+_resmgr_detach_id.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_detach_id.c
+END
+resmgr_ocb.c
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_ocb.c
+END
+_resmgr_notify_handler.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/_resmgr_notify_handler.c
+END
+resmgr_pathname_detach.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_pathname_detach.c
+END
+resmgr_iofuncs.c
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_iofuncs.c
+END
+resmgr_msgreadv.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/lib/c/resmgr/resmgr_msgreadv.c
+END

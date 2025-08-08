@@ -1,0 +1,108 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/lib/c/misc
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+arm
+dir
+
+delay.c
+file
+
+
+
+
+2007-11-06T15:57:04.000000Z
+9bcf6909d5ab81a752185f4f5df59ec7
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+clearenv.c
+file
+
+
+
+
+2007-11-06T15:57:04.000000Z
+ceaa7300ebfd5ab7a261352d8496c2e2
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+ppc
+dir
+
+min.c
+file
+
+
+
+
+2007-11-06T15:57:04.000000Z
+acd5f97aceaa4df13f275be7cb20a683
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+x86
+dir
+
+max.c
+file
+
+
+
+
+2007-11-06T15:57:04.000000Z
+c8eb7b18b9e152a358c7c4c54fcb1dcf
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+
+mips
+dir
+
+sh
+dir
+
+Makefile
+file
+
+
+
+
+2007-11-06T15:57:04.000000Z
+ae9a45f3fff9eb9f9bee8be309d7a682
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

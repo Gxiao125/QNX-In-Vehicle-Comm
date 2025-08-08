@@ -1,0 +1,92 @@
+8
+
+dir
+157445
+http://community.qnx.com/svn/repos/coreos_pub/trunk/services
+http://community.qnx.com/svn/repos/coreos_pub
+
+
+
+2007-11-02T18:59:43.595549Z
+157350
+dbailey
+
+
+svn:special svn:externals svn:needs-lock
+
+
+
+
+
+
+
+
+
+
+
+66397c30-d439-0410-9169-d310cd49de8e
+
+lpd
+dir
+
+random
+dir
+
+mig4nto
+dir
+
+syslogd
+dir
+
+system
+dir
+
+tinit
+dir
+
+dumper
+dir
+
+pipe
+dir
+
+tracelogger
+dir
+
+cron
+dir
+
+kdebug
+dir
+
+mqueue
+dir
+
+devc-ditto
+dir
+
+slogger
+dir
+
+init
+dir
+
+kdumper
+dir
+
+mq
+dir
+
+Makefile
+file
+
+
+
+
+2007-11-06T15:20:40.000000Z
+04f2e8d4d08f38feb433579dc3c4c65c
+2007-11-02T21:10:56.630668Z
+153052
+coreos
+has-props
+

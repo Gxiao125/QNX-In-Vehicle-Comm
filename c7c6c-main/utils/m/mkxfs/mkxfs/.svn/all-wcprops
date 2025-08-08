@@ -1,0 +1,83 @@
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/repos/coreos_pub/!svn/ver/155019/trunk/utils/m/mkxfs/mkxfs
+END
+mk_flash_fsys_v3.c
+K 25
+svn:wc:ra_dav:version-url
+V 82
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkxfs/mkxfs/mk_flash_fsys_v3.c
+END
+parse_file_attr.c
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkxfs/mkxfs/parse_file_attr.c
+END
+mk_et_fsys.c
+K 25
+svn:wc:ra_dav:version-url
+V 76
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkxfs/mkxfs/mk_et_fsys.c
+END
+mkffs.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkxfs/mkxfs/mkffs.c
+END
+parse_script_attr.c
+K 25
+svn:wc:ra_dav:version-url
+V 83
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkxfs/mkxfs/parse_script_attr.c
+END
+mkxfs.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153604/trunk/utils/m/mkxfs/mkxfs/mkxfs.c
+END
+mk_flash_fsys.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkxfs/mkxfs/mk_flash_fsys.c
+END
+struct.h
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153604/trunk/utils/m/mkxfs/mkxfs/struct.h
+END
+booter.c
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkxfs/mkxfs/booter.c
+END
+mkffs.h
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkxfs/mkxfs/mkffs.h
+END
+crc32.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkxfs/mkxfs/crc32.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/repos/coreos_pub/!svn/ver/153052/trunk/utils/m/mkxfs/mkxfs/Makefile
+END
+mk_image_fsys.c
+K 25
+svn:wc:ra_dav:version-url
+V 79
+/svn/repos/coreos_pub/!svn/ver/155019/trunk/utils/m/mkxfs/mkxfs/mk_image_fsys.c
+END
